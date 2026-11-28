@@ -64,14 +64,14 @@ Open <http://localhost:3000>. The language toggle (EN / VI) is stored in
 
 ### Access from another device (LAN)
 
-Find the host's LAN IP with `ipconfig`, then point both sides at it:
-
-1. `backend/.env`: add the frontend origin, for example
-   `ALLOWED_ORIGINS=http://localhost:3000,http://172.16.4.212:3000`
-2. `frontend/.env.local`: `NEXT_PUBLIC_API_URL=http://172.16.4.212:8000`
-3. `frontend/next.config.ts`: add the hostname to `allowedDevOrigins`
-   (hostname only, no scheme or port) so `next dev` serves its own assets.
-4. Start the backend with `--host 0.0.0.0` so it is reachable beyond loopback.
+1. Start the backend with `--host 0.0.0.0` so it is reachable beyond loopback.
+2. Add the frontend hostname to `allowedDevOrigins` in
+   `frontend/next.config.ts` (hostname only, no scheme or port) so `next dev`
+   serves its own assets.
+3. Leave `NEXT_PUBLIC_API_URL` unset in development: the app calls the page's
+   hostname on port 8000, so it follows whatever address you open.
+4. The backend accepts `localhost` and private-range origins (`allow_origin_regex`
+   in `app/main.py`); use `ALLOWED_ORIGINS` for anything else.
 
 Environment files are read at startup, so restart both servers after changing
 them. `backend/.env` and `frontend/.env.local` are gitignored.

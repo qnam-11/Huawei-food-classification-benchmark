@@ -50,6 +50,14 @@ app.add_middleware(UploadLimitMiddleware, max_bytes=settings.max_upload_bytes)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.origins,
+    # Dev servers move between localhost and LAN IPs; allow the private ranges.
+    allow_origin_regex=(
+        r"http://(localhost|127\.0\.0\.1"
+        r"|10\.\d{1,3}\.\d{1,3}\.\d{1,3}"
+        r"|192\.168\.\d{1,3}\.\d{1,3}"
+        r"|169\.254\.\d{1,3}\.\d{1,3}"
+        r"|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3})(?::\d+)?"
+    ),
     allow_methods=["*"],
     allow_headers=["*"],
 )

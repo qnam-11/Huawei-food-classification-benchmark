@@ -11,7 +11,7 @@ if (process.env.VERCEL && !apiUrl?.startsWith("https://")) {
 
 const nextConfig: NextConfig = {
   /* config options here */
-  allowedDevOrigins: ["172.16.4.212"],
+  allowedDevOrigins: ["192.168.1.9", "169.254.115.147"],
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
