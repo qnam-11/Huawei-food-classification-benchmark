@@ -15,3 +15,5 @@ backend/checkpoints/**/*.pt
 Thumbs.db
 
 dataset/
+data/
+checkpoints/
