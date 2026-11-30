@@ -2,28 +2,13 @@ from __future__ import annotations
 
 from typing import Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict, Field
 
 
-class ModelSummary(BaseModel):
-    id: str
-    display_name: str
-    val_macro_f1: float
-    img: int
+class Prediction(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
 
-
-class ModelsResponse(BaseModel):
-    models: list[ModelSummary]
-    max_upload_mb: int
-
-
-class ModelInfo(BaseModel):
-    id: str
-    display_name: str
-
-
-class PredictionItem(BaseModel):
-    slug: str
+    slug: str = Field(alias="class")
     name_vi: str
     name_en: str
     confidence: float
@@ -37,23 +22,27 @@ class Macros(BaseModel):
 
 
 class Nutrition(BaseModel):
+    total: Macros
     per_100g: Macros
-    serving_g: float
-    per_serving: Macros
-    verified: bool
-    source: str
 
 
-class PredictResponse(BaseModel):
-    status: Literal["ok", "unrecognized"]
-    model: ModelInfo
-    prediction: PredictionItem | None
-    top3: list[PredictionItem]
-    nutrition: Nutrition | None
-    latency_ms: int
+class Volume(BaseModel):
+    value: int
+    unit: Literal["g", "ml"]
+    method: Literal["kb_baseline"]
+    label: Literal["estimate"]
+
+
+class AnalyzeResponse(BaseModel):
+    unknown: bool
+    prediction: Prediction | None = None
+    volume: Volume | None = None
+    nutrition: Nutrition | None = None
+    kb_verified: bool
+    message: dict[str, str] | None = None
 
 
 class HealthResponse(BaseModel):
     status: str
     device: str
-    models: int
+    classes: int

@@ -12,8 +12,7 @@ def build_transform(img: int, mean, std) -> T.Compose:
     # identical to tf_eval in the training notebooks
     return T.Compose(
         [
-            T.Resize(int(img * 1.14)),
-            T.CenterCrop(img),
+            T.Resize((img, img)),
             T.ToTensor(),
             T.Normalize(mean, std),
         ]

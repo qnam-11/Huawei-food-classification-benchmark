@@ -22,11 +22,6 @@ class UnsupportedTypeError(AppError):
     code = "unsupported_type"
 
 
-class UnknownModelError(AppError):
-    status_code = 422
-    code = "unknown_model"
-
-
 class InferenceFailedError(AppError):
     status_code = 500
     code = "inference_failed"

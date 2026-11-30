@@ -53,7 +53,7 @@ export default function ImageUploader({
       />
 
       {previewUrl ? (
-        <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
+        <div className="overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm">
           <div className="relative aspect-[4/3] w-full bg-neutral-100">
             <Image
               src={previewUrl}
@@ -64,12 +64,12 @@ export default function ImageUploader({
               className="object-contain"
             />
           </div>
-          <div className="flex justify-end border-t border-neutral-200 p-3">
+          <div className="flex justify-end border-t border-neutral-100 p-3">
             <button
               type="button"
               onClick={() => inputRef.current?.click()}
               disabled={disabled}
-              className="rounded-lg border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:bg-neutral-100 disabled:opacity-50"
+              className="rounded-xl border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:bg-neutral-100 disabled:opacity-50"
             >
               {t("changePhoto")}
             </button>
@@ -90,10 +90,10 @@ export default function ImageUploader({
             handleFile(event.dataTransfer.files?.[0]);
           }}
           disabled={disabled}
-          className={`flex w-full flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed px-6 py-14 text-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 disabled:opacity-50 ${
+          className={`flex w-full flex-col items-center justify-center gap-2 rounded-3xl border-2 border-dashed px-6 py-14 text-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8d1d3b] disabled:opacity-50 ${
             dragging
-              ? "border-emerald-500 bg-emerald-50"
-              : "border-neutral-300 bg-white hover:border-neutral-400 hover:bg-neutral-50"
+              ? "border-[#8d1d3b] bg-[#f7e9ee]"
+              : "border-neutral-300 bg-white hover:border-[#8d1d3b] hover:bg-[#fbf4f6]"
           }`}
         >
           <span className="text-base font-medium text-neutral-800">

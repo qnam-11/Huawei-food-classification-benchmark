@@ -1,17 +1,5 @@
-export type ModelSummary = {
-  id: string;
-  display_name: string;
-  val_macro_f1: number;
-  img: number;
-};
-
-export type ModelsResponse = {
-  models: ModelSummary[];
-  max_upload_mb: number;
-};
-
-export type PredictionItem = {
-  slug: string;
+export type Prediction = {
+  class: string;
   name_vi: string;
   name_en: string;
   confidence: number;
@@ -25,18 +13,22 @@ export type Macros = {
 };
 
 export type Nutrition = {
+  total: Macros;
   per_100g: Macros;
-  serving_g: number;
-  per_serving: Macros;
-  verified: boolean;
-  source: string;
 };
 
-export type PredictResponse = {
-  status: "ok" | "unrecognized";
-  model: { id: string; display_name: string };
-  prediction: PredictionItem | null;
-  top3: PredictionItem[];
-  nutrition: Nutrition | null;
-  latency_ms: number;
+export type Volume = {
+  value: number;
+  unit: "g" | "ml";
+  method: "kb_baseline";
+  label: "estimate";
+};
+
+export type AnalyzeResponse = {
+  unknown: boolean;
+  prediction?: Prediction | null;
+  volume?: Volume | null;
+  nutrition?: Nutrition | null;
+  kb_verified: boolean;
+  message?: { en: string; vi: string } | null;
 };

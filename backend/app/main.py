@@ -6,9 +6,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.config import settings
-from app.routes import health, models, predict
+from app.routes import analyze, health
 from app.services.knowledge_base import KnowledgeBase
-from app.services.model_registry import ModelRegistry
+from app.services.model import load_model
 from app.utils.errors import AppError
 from app.utils.upload_limit import UploadLimitMiddleware
 
@@ -17,29 +17,26 @@ logger = logging.getLogger("food_web")
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    if not settings.model_file.exists():
+        raise RuntimeError(f"checkpoint not found: {settings.model_file}")
     if not settings.kb_file.exists():
         raise RuntimeError(f"nutrition CSV not found: {settings.kb_file}")
-    if not settings.models_path.exists():
-        raise RuntimeError(
-            f"{settings.models_path} not found. Run: python scripts/build_registry.py"
-        )
 
-    app.state.kb = KnowledgeBase(settings.kb_file)
-    app.state.registry = ModelRegistry()
-    missing = [
-        entry["path"]
-        for entry in app.state.registry.list_models()
-        if not settings.resolve(entry["path"]).exists()
-    ]
+    kb = KnowledgeBase(settings.kb_file)
+    loaded = load_model(settings.model_file, settings.torch_device())
+    missing = sorted(set(loaded.classes) - kb.verified_slugs)
     if missing:
         raise RuntimeError(
-            f"missing checkpoint files: {missing}. Run: python scripts/build_registry.py"
+            f"classes without a verified knowledge-base row: {missing}"
         )
+
+    app.state.kb = kb
+    app.state.model = loaded
     logger.info(
-        "device=%s models=%d classes_in_csv=%d",
-        app.state.registry.device,
-        len(app.state.registry.list_models()),
-        len(app.state.kb.slugs),
+        "device=%s backbone=%s classes=%d",
+        settings.torch_device(),
+        loaded.backbone,
+        len(loaded.classes),
     )
     yield
 
@@ -63,8 +60,7 @@ app.add_middleware(
 )
 
 app.include_router(health.router)
-app.include_router(models.router)
-app.include_router(predict.router)
+app.include_router(analyze.router)
 
 
 @app.exception_handler(AppError)

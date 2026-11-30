@@ -1,33 +1,29 @@
 import pytest
 
 from app.config import settings
-from app.services.model_registry import ModelRegistry
+from app.services.model import load_model
 from app.services.predictor import predict
 from app.services.preprocess import load_image
 from tests.conftest import FIXTURES, checkpoints_present
 
+pytestmark = pytest.mark.skipif(
+    not checkpoints_present(), reason="checkpoint not present"
+)
+
 
 @pytest.fixture(scope="module")
-def registry():
-    if not checkpoints_present():
-        pytest.skip("checkpoints not present")
-    return ModelRegistry()
+def loaded():
+    return load_model(settings.model_file, settings.torch_device())
 
 
-def test_spring_roll_is_recognized(registry, kb):
-    image = load_image((FIXTURES / "goi_cuon.jpg").read_bytes())
-    for model_id in ("mobilenetv3_large_100", "efficientnet_b0", "densenet121"):
-        result = predict(registry.get(model_id), image, kb, settings.unknown_threshold)
-        assert result.status == "ok", model_id
-        assert result.prediction["slug"] == "goi_cuon", model_id
-        assert result.nutrition is not None
-        assert len(result.top3) == 3
+def test_pho_is_recognized(loaded):
+    image = load_image((FIXTURES / "pho.jpg").read_bytes())
+    result = predict(loaded, image, settings.unknown_threshold)
+    assert result is not None
+    assert result.slug == "pho"
+    assert result.confidence >= 0.5
 
 
-def test_low_confidence_is_unrecognized(registry, kb):
-    image = load_image((FIXTURES / "goi_cuon.jpg").read_bytes())
-    result = predict(registry.get("mobilenetv3_large_100"), image, kb, 0.99)
-    assert result.status == "unrecognized"
-    assert result.prediction is None
-    assert result.nutrition is None
-    assert len(result.top3) == 3
+def test_low_confidence_is_unknown(loaded):
+    image = load_image((FIXTURES / "pho.jpg").read_bytes())
+    assert predict(loaded, image, 1.01) is None

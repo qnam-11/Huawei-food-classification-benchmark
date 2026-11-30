@@ -7,7 +7,7 @@ router = APIRouter()
 
 @router.get("/health", response_model=HealthResponse)
 def health(request: Request) -> HealthResponse:
-    registry = request.app.state.registry
+    loaded = request.app.state.model
     return HealthResponse(
-        status="ok", device=registry.device, models=len(registry.list_models())
+        status="ok", device=str(next(loaded.model.parameters()).device), classes=len(loaded.classes)
     )

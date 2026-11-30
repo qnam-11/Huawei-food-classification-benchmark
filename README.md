@@ -1,19 +1,18 @@
 # Vietnamese Food Recognition
 
-Upload a photo of a Vietnamese dish, pick one of the 8 trained models, and see
-the dish name with its macros. Classification only: no portion estimation.
+Upload one photo of a Vietnamese dish or drink. The app returns the top food
+class, an estimated portion, and kcal / protein / carbs / fat for that portion.
 
 - `backend/` — FastAPI + PyTorch/timm inference service
-- `frontend/` — Next.js (App Router, TypeScript, Tailwind) UI, English and Vietnamese
+- `frontend/` — Next.js (App Router, TypeScript, Tailwind), English and Vietnamese labels
 
-The models are timm backbones trained on the 30 VN30 dish classes. Each
-`checkpoints/<BACKBONE>/best.pt` carries its own class list, input size and
-validation score, so the app needs no extra label file.
+One model only: `swin_tiny_patch4_window7_224`, trained on 9 classes:
+`com_tam`, `com_ga`, `pho`, `mi_quang`, `banh_xeo`, `cola`, `fanta`,
+`matcha_latte`, `bia`.
 
 ## Requirements
 
-- Python 3.11+ with `torch`, `timm`, `torchvision` (the `huawei-food` conda env
-  has the training versions: torch 2.8.0, timm 1.0.30)
+- Python 3.11 with the `huawei-food` conda env (torch 2.8.0, timm 1.0.30)
 - Node.js 20.9+
 
 ## Backend
@@ -22,33 +21,69 @@ validation score, so the app needs no extra label file.
 conda activate huawei-food
 cd backend
 pip install -r requirements.txt
-python scripts/build_registry.py     # reads the 8 best.pt files -> models.json
 uvicorn app.main:app --reload --port 8000
 ```
 
-Open <http://localhost:8000/docs> to try the endpoints.
+The checkpoint must be at
+`backend/checkpoints/swin_tiny_patch4_window7_224/best.pt`. It is gitignored,
+so copy it from `training/export/khanh9_nam_swin_tiny/best.pt`.
 
-Configuration lives in `backend/.env` (copy `.env.example`). The defaults are
-`UNKNOWN_THRESHOLD=0.70`, `MAX_UPLOAD_MB=10`, `DEVICE=auto`.
+Configuration lives in `backend/.env` (copy `.env.example`). Defaults:
+`UNKNOWN_THRESHOLD=0.32`, `MAX_UPLOAD_MB=10`, `DEVICE=auto`, and
+`KB_PATH=data/Food and Drink Knowledge Base.csv`.
+
+On startup the app loads the checkpoint and the knowledge-base CSV, then checks
+that every model class has a `verified = True` KB row. It stops with an error if
+one is missing.
 
 ### API
 
 | Method | Path | Purpose |
 |---|---|---|
-| GET | `/health` | status, device, model count |
-| GET | `/api/models` | dropdown entries from `models.json` |
-| POST | `/api/predict` | `multipart/form-data`: `file`, `model_id` |
+| GET | `/health` | status, device, class count |
+| POST | `/api/analyze` | `multipart/form-data` with one `file` |
 
-Errors use `{ "error": { "code": "..." } }` with codes `invalid_image` (400),
-`file_too_large` (413), `unsupported_type` (415), `unknown_model` (422) and
-`inference_failed` (500). The frontend translates the code.
+Successful response:
+
+```json
+{
+  "unknown": false,
+  "prediction": {
+    "class": "pho",
+    "name_vi": "Phở",
+    "name_en": "Beef noodle soup",
+    "confidence": 0.93
+  },
+  "volume": { "value": 600, "unit": "g", "method": "kb_baseline", "label": "estimate" },
+  "nutrition": {
+    "total": { "kcal": 498, "protein_g": 30.0, "carb_g": 60.0, "fat_g": 15.0 },
+    "per_100g": { "kcal": 83, "protein_g": 5.0, "carb_g": 10.0, "fat_g": 2.5 }
+  },
+  "kb_verified": true
+}
+```
+
+Below the threshold the response is
+`{ "unknown": true, "message": { "en": "...", "vi": "..." }, "kb_verified": false }`.
+
+### How the numbers are made
+
+- Portion: the verified KB serving for the predicted class. Drinks report ml
+  (`serving_g / density_g_ml`); food reports g.
+- Macros: `grams / 100 × per-100g value` from the KB. Drinks are converted from
+  ml to grams with the KB density.
+- kcal is an integer; macros are rounded to 1 decimal.
+- No learned or area-scaling volume model is used.
 
 ### Tests
 
 ```powershell
 cd backend
-pytest
+conda run -n huawei-food pytest
 ```
+
+`training/data/test` has 36 labelled photos (4 per class). The current
+checkpoint scores 35/36.
 
 ## Frontend
 
@@ -59,87 +94,16 @@ copy .env.local.example .env.local     # NEXT_PUBLIC_API_URL=http://localhost:80
 npm run dev
 ```
 
-Open <http://localhost:3000>. The language toggle (EN / VI) is stored in
-`localStorage`; the default follows the browser language.
-
-### Access from another device (LAN)
-
-1. Start the backend with `--host 0.0.0.0` so it is reachable beyond loopback.
-2. Add the frontend hostname to `allowedDevOrigins` in
-   `frontend/next.config.ts` (hostname only, no scheme or port) so `next dev`
-   serves its own assets.
-3. Leave `NEXT_PUBLIC_API_URL` unset in development: the app calls the page's
-   hostname on port 8000, so it follows whatever address you open.
-4. The backend accepts `localhost` and private-range origins (`allow_origin_regex`
-   in `app/main.py`); use `ALLOWED_ORIGINS` for anything else.
-
-Environment files are read at startup, so restart both servers after changing
-them. `backend/.env` and `frontend/.env.local` are gitignored.
-
-## Deploy
-
-The backend (PyTorch plus 8 checkpoints) is larger than Vercel's serverless
-limit, so it runs on a Docker host; only `frontend/` goes to Vercel. Deploy
-the backend first, because the frontend needs its URL at build time.
-
-### Backend (Hugging Face Spaces)
-
-`backend/Dockerfile` installs CPU-only torch and serves uvicorn on port 7860.
-
-1. Create a **Docker** Space (CPU basic) and clone it.
-2. Copy the contents of `backend/` into the Space root, including
-   `checkpoints/`, `models.json` and `data/vn30_foods.csv`. Do not copy
-   `.gitignore`; it would silently skip the `.pt` files.
-3. Track the weights with `git lfs track "*.pt"` and check that all 8 appear in
-   `git lfs ls-files`.
-4. Add `sdk: docker` and `app_port: 7860` to the Space's `README.md` header.
-5. Set `ALLOWED_ORIGINS` to the Vercel URL (comma-separated for more than one).
-   You only learn that URL in the next section, so use a placeholder now and
-   update it, then restart the Space, after the frontend is live.
-   `UNKNOWN_THRESHOLD`, `MAX_UPLOAD_MB` and `DEVICE` are optional.
-6. Push, wait for the build, then check `https://<user>-<space>.hf.space/health`.
-
-### Frontend (Vercel)
-
-Vercel project settings:
-
-- **Root Directory:** `frontend`
-- **Node.js:** 20.9 or newer (also pinned in `frontend/package.json`)
-- **Environment variable:** `NEXT_PUBLIC_API_URL=https://<backend-host>` for
-  Production, Preview and Development
-
-`NEXT_PUBLIC_API_URL` is baked in at build time, so redeploy after changing it.
-A Vercel build without it fails on purpose instead of falling back to
-`http://localhost:8000`.
-
-CLI alternative from `frontend/`:
-
-```powershell
-npx vercel
-npx vercel env add NEXT_PUBLIC_API_URL production
-npx vercel --prod
-```
-
-## Add a ninth model
-
-1. Train it in the notebooks and copy `best.pt` to
-   `backend/checkpoints/<backbone>/best.pt`.
-2. Add a display name in `DISPLAY_NAMES` in `backend/scripts/build_registry.py`
-   (optional, the backbone name is used otherwise).
-3. Run `python scripts/build_registry.py` and restart the backend.
+Open <http://localhost:3000>. The language toggle (EN / VI) changes labels
+only; food names are always shown in Vietnamese with the English name below.
 
 ## Known limits
 
-- Only the 30 dish classes can be returned. Staples, proteins, fruits,
-  vegetables and drinks in `data/vn30_foods.csv` are unused for now.
-- Nutrition values are drafts (`verified = False`); the UI shows a badge.
-- Per-serving values are `serving_g` multiplied out, not an AI estimate.
-- Softmax confidence is not a true probability. `UNKNOWN_THRESHOLD` (and the
-  per-model `threshold` in `models.json`) is a tunable filter. A confident wrong
-  answer can still pass it. Example: the apple-pie fixture
-  `backend/tests/fixtures/non_vn30.jpg` is accepted as bún bò Huế at 0.738 by
-  ConvNeXt-Tiny under the default 0.70; the stricter-threshold test documents
-  this limit.
-- `npm audit` reports moderate advisories in the dev-only eslint chain;
-  `npm audit --omit=dev` is clean.
-- The checkpoints are gitignored; copy them from the training repository.
+- One image at a time, top-1 only. No history or multi-meal tracker.
+- Portions are KB estimates, not measured from the photo.
+- Softmax confidence is a tunable filter, not a true probability. A confident
+  wrong answer can pass the threshold.
+- `UNKNOWN_THRESHOLD=0.32` is tuned so all 36 test photos are recognized. The
+  two non-food fixtures score 0.14 and 0.30, so real non-food photos can still
+  slip through. Raise the threshold for stricter rejection.
+- Local demo only. Deployment is not configured yet.

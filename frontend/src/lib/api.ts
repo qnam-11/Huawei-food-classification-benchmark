@@ -1,4 +1,4 @@
-import type { ModelsResponse, PredictResponse } from "@/types/api";
+import type { AnalyzeResponse } from "@/types/api";
 
 const API_URL =
   process.env.NEXT_PUBLIC_API_URL ??
@@ -24,32 +24,17 @@ async function readErrorCode(response: Response): Promise<string> {
   }
 }
 
-export async function fetchModels(signal?: AbortSignal): Promise<ModelsResponse> {
-  let response: Response;
-  try {
-    response = await fetch(`${API_URL}/api/models`, { signal });
-  } catch {
-    throw new ApiError("network_error");
-  }
-  if (!response.ok) {
-    throw new ApiError(await readErrorCode(response));
-  }
-  return response.json();
-}
-
-export async function predict(
+export async function analyze(
   file: File,
-  modelId: string,
   signal?: AbortSignal,
-): Promise<PredictResponse> {
+): Promise<AnalyzeResponse> {
   const form = new FormData();
   form.append("file", file);
-  form.append("model_id", modelId);
 
   let response: Response;
   const timeout = AbortSignal.timeout(60_000);
   try {
-    response = await fetch(`${API_URL}/api/predict`, {
+    response = await fetch(`${API_URL}/api/analyze`, {
       method: "POST",
       body: form,
       signal: signal ? AbortSignal.any([signal, timeout]) : timeout,

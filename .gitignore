@@ -17,3 +17,9 @@ Thumbs.db
 dataset/
 data/
 checkpoints/
+export/
+
+# Crawl pipeline — local config and working files (each person keeps their own copy)
+tool/crawl/pipeline/categories.json
+tool/crawl/pipeline/work/
+tool/

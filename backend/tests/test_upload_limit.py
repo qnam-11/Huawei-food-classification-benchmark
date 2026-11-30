@@ -8,7 +8,7 @@ def _scope(content_length: int | None = None) -> dict:
     headers = []
     if content_length is not None:
         headers.append((b"content-length", str(content_length).encode()))
-    return {"type": "http", "path": "/api/predict", "headers": headers}
+    return {"type": "http", "path": "/api/analyze", "headers": headers}
 
 
 def test_content_length_over_limit_is_rejected_before_app_runs():

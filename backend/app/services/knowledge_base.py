@@ -12,63 +12,49 @@ class KnowledgeBase:
         with path.open(encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh))
         self._rows: dict[str, dict[str, str]] = {}
-        self._nutrition: dict[str, dict[str, float] | None] = {}
+        self._info: dict[str, dict] = {}
         for row in rows:
             slug = row["slug"].strip()
             if slug in self._rows:
                 raise ValueError(f"duplicate slug in {path}: {slug}")
             self._rows[slug] = row
-            self._nutrition[slug] = self._parse_nutrition(path, slug, row)
+            self._info[slug] = self._parse(path, slug, row)
 
     @staticmethod
-    def _parse_nutrition(
-        path: Path, slug: str, row: dict[str, str]
-    ) -> dict[str, float] | None:
+    def _parse(path: Path, slug: str, row: dict[str, str]) -> dict:
         values = {key: row.get(key, "").strip() for key in PER_100G_KEYS}
         serving = row.get("serving_g", "").strip()
-        if not serving or any(not value for value in values.values()):
-            return None
+        verified = row.get("verified", "").strip().lower() == "true"
+        if not verified or not serving or any(not value for value in values.values()):
+            return {"slug": slug, "verified": False}
         try:
             parsed = {key: float(value) for key, value in values.items()}
             parsed["serving_g"] = float(serving)
+            parsed["density_g_ml"] = float(row.get("density_g_ml") or 1.0)
         except ValueError as exc:
             raise ValueError(f"{path}: {slug}: {exc}") from exc
         if not all(math.isfinite(value) for value in parsed.values()):
             raise ValueError(f"{path}: {slug}: macros must be finite numbers")
-        return parsed
+        return {
+            "slug": slug,
+            "name_vi": row["name_vi"],
+            "name_en": row["name_en"],
+            "group": row.get("group", "").strip(),
+            **parsed,
+            "verified": True,
+            "source": row.get("nutrition_source", "").strip(),
+        }
 
     @property
-    def slugs(self) -> set[str]:
-        return set(self._rows)
+    def verified_slugs(self) -> set[str]:
+        return {slug for slug, info in self._info.items() if info["verified"]}
 
-    def get(self, slug: str) -> dict[str, str] | None:
-        return self._rows.get(slug)
+    def info(self, slug: str) -> dict | None:
+        info = self._info.get(slug)
+        return info if info and info["verified"] else None
 
     def name(self, slug: str) -> tuple[str, str]:
         row = self._rows.get(slug)
         if row is None:
             return slug, slug
         return row["name_vi"], row["name_en"]
-
-    def nutrition_for(self, slug: str) -> dict | None:
-        values = self._nutrition.get(slug)
-        if values is None:
-            return None
-        row = self._rows[slug]
-
-        def macros(scale: float) -> dict:
-            return {
-                "kcal": round(values["kcal_100g"] * scale),
-                "protein_g": round(values["protein_100g"] * scale, 1),
-                "carb_g": round(values["carb_100g"] * scale, 1),
-                "fat_g": round(values["fat_100g"] * scale, 1),
-            }
-
-        serving_g = values["serving_g"]
-        return {
-            "per_100g": macros(1.0),
-            "serving_g": serving_g,
-            "per_serving": macros(serving_g / 100.0),
-            "verified": row.get("verified", "").strip().lower() == "true",
-            "source": row.get("nutrition_source", "").strip(),
-        }

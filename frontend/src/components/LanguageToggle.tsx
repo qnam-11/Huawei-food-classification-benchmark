@@ -9,7 +9,7 @@ export default function LanguageToggle() {
 
   return (
     <div
-      className="inline-flex overflow-hidden rounded-lg border border-neutral-300"
+      className="inline-flex overflow-hidden rounded-xl border border-neutral-300"
       role="group"
       aria-label={t("language")}
     >
@@ -19,9 +19,9 @@ export default function LanguageToggle() {
           type="button"
           aria-pressed={lang === option}
           onClick={() => setLang(option)}
-          className={`px-3 py-1.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${
+          className={`px-3 py-1.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8d1d3b] ${
             lang === option
-              ? "bg-neutral-900 text-white"
+              ? "bg-[#8d1d3b] text-white"
               : "bg-white text-neutral-600 hover:bg-neutral-100"
           }`}
         >

@@ -8,7 +8,7 @@ from starlette.types import ASGIApp, Message, Receive, Scope, Send
 class UploadLimitMiddleware:
     """Reject oversized uploads before Starlette spools them to disk."""
 
-    def __init__(self, app: ASGIApp, max_bytes: int, path: str = "/api/predict"):
+    def __init__(self, app: ASGIApp, max_bytes: int, path: str = "/api/analyze"):
         self.app = app
         self.max_bytes = max_bytes
         self.path = path

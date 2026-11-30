@@ -1,4 +1,3 @@
-import json
 import sys
 from pathlib import Path
 
@@ -15,16 +14,13 @@ FIXTURES = Path(__file__).resolve().parent / "fixtures"
 
 
 def checkpoints_present() -> bool:
-    if not settings.models_path.exists():
-        return False
-    entries = json.loads(settings.models_path.read_text(encoding="utf-8"))
-    return all(settings.resolve(entry["path"]).exists() for entry in entries)
+    return settings.model_file.exists()
 
 
 @pytest.fixture(scope="session")
 def client():
     if not checkpoints_present():
-        pytest.skip("checkpoints not present")
+        pytest.skip("checkpoint not present")
     with TestClient(app) as test_client:
         yield test_client
 
