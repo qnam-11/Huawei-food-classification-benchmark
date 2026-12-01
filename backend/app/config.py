@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     unknown_threshold: float = 0.32
     max_upload_mb: int = 10
     model_path: str = "checkpoints/swin_tiny_patch4_window7_224/best.pt"
-    kb_path: str = "data/Food and Drink Knowledge Base.csv"
+    kb_path: str = "data/Food and Drink Knowledge Base ver 2.csv"
     allowed_origins: str = "http://localhost:3000"
     device: str = "auto"
 
