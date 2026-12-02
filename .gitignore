@@ -15,7 +15,7 @@ backend/checkpoints/**/*.pt
 Thumbs.db
 
 dataset/
-data/
+training/data/
 checkpoints/
 export/
 

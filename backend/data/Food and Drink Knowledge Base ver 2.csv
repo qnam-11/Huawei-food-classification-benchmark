@@ -1,0 +1,601 @@
+﻿id,slug,name_vi,name_en,group,kcal_100g,protein_100g,carb_100g,fat_100g,serving_g,density_g_ml,verified,image_url
+0,banh_beo,Bánh bèo,Steamed rice cakes with shrimp,dish,160,5.0,28.0,3.0,120,1.0,True,https://whattocooktoday.com/wp-content/uploads/2016/08/IMG_1118.jpg
+1,banh_bot_loc,Bánh bột lọc,Tapioca dumplings,dish,190,7.0,33.0,3.0,150,1.0,True,https://vickypham.com/wp-content/uploads/2018/02/Vietnamese-clear-crystal-tapioca-dumpling-pork-shimp-banh-bot-loc-1-2.jpg
+2,banh_can,Bánh căn,Mini rice pancakes,dish,190,8.0,25.0,6.0,120,1.0,True,https://hellophanrang.com/wp-content/uploads/2022/04/z3339187298638_bc2b0a2f77d01398763330694a336364.jpg
+3,banh_canh,Bánh canh,Thick tapioca noodle soup,dish,90,5.0,15.0,1.5,450,1.0,True,https://bathaofood.com/wp-content/uploads/to-banh-canh-ca-loc-bathao-1-scaled.jpg
+4,banh_chung,Bánh chưng,Sticky rice cake with pork and bean,dish,190,6.0,28.0,6.0,200,1.0,True,https://img4.thuthuatphanmem.vn/uploads/2019/12/16/hinh-anh-dep-nhat-ve-banh-chung-ngay-tet_023619944.jpg
+5,banh_cuon,Bánh cuốn,Steamed rice rolls,dish,150,5.0,24.0,3.5,200,1.0,True,https://jenhdao.com/wp-content/uploads/2022/11/IMG_0489-scaled.jpg
+6,banh_duc,Bánh đúc,Rice flour cake,dish,130,2.0,26.0,2.0,200,1.0,True,https://inauanngon.com/wp-content/uploads/2022/01/Hinh-4-thuong-thuc-banh-duc-1.jpg
+7,banh_gio,Bánh giò,Pyramid rice dumpling with pork,dish,170,6.0,22.0,6.0,150,1.0,True,https://mmpro.vn/media/magearray/news/image/banh-gio-thumbnail_2.webp
+8,banh_khot,Bánh khọt,Mini savory pancakes,dish,220,6.0,22.0,12.0,150,1.0,True,https://vielimousine.com/wp-content/uploads/2022/05/quan-banh-khot-vung-tau.jpg
+9,banh_mi,Bánh mì,Vietnamese baguette sandwich,dish,250,9.0,38.0,7.0,180,0.4,True,https://nld.mediacdn.vn/291774122806476800/2025/7/4/4410215159895271031755956554537610919870397n-e1716881251709-17516189403821059573153.jpg
+10,banh_pia,Bánh pía,Flaky pastry with filling,dish,380,5.0,52.0,17.0,100,1.0,True,https://salt.tikicdn.com/ts/product/ef/71/c6/5e92c3e29cf6f7962a800070a7ee47c8.jpg
+11,banh_tet,Bánh tét,Cylindrical sticky rice cake,dish,180,5.0,30.0,4.0,200,1.0,True,https://delishglobe.com/wp-content/uploads/2024/11/Banh-Tet-Sticky-Rice-Cake-3.png
+12,banh_trang_nuong,Bánh tráng nướng,Grilled rice paper,dish,230,7.0,30.0,8.0,100,0.5,True,https://thanhnien.mediacdn.vn/uploaded/tamnm/2021_05_21/banh-trang-nuong-chu-dung-21052021_XDPH.jpg?width=500
+13,banh_xeo,Bánh xèo,Crispy savory crepe,dish,140,6.2,18.0,4.9,226,0.6,True,https://amthucmuonnoi.net/wp-content/uploads/2022/11/banh-xeo-1-1.jpg
+14,bun_bo_hue,Bún bò Huế,Hue spicy beef noodle soup,dish,80,5.0,9.0,2.5,550,1.0,True,https://media.phunutoday.vn/files/news/2024/10/05/cach-nau-bun-bo-hue-chuan-ngon-vung-may-cung-lam-duoc-164442.jpg
+15,bun_dau_mam_tom,Bún đậu mắm tôm,"Noodles, fried tofu, shrimp paste",dish,190,8.0,20.0,9.0,400,1.0,True,https://img5.thuthuatphanmem.vn/uploads/2021/11/24/hinh-anh-met-bun-dau-mam-tom-ngon-ngat-ngay_101913146.jpg
+16,bun_mam,Bún mắm,Fermented fish noodle soup,dish,85,5.0,11.0,2.5,500,1.0,True,https://media-cdn-v2.laodong.vn/storage/newsportal/2024/1/8/1290144/Bun-Mam-4.jpg
+17,bun_rieu,Bún riêu,Crab and tomato noodle soup,dish,70,4.0,9.0,2.0,500,1.0,True,https://bepmina.vn/wp-content/uploads/2021/12/bun-rieu-cua-ngon.jpeg
+18,bun_thit_nuong,Bún thịt nướng,Grilled pork vermicelli bowl,dish,150,8.0,20.0,4.5,400,1.0,True,https://tarasmulticulturaltable.com/wp-content/uploads/2015/01/Bun-Thit-Nuong-1-of-3.jpg
+19,ca_kho_to,Cá kho tộ,Caramelised fish in clay pot,dish,160,15.0,4.0,9.0,150,1.0,True,https://winefood.com.vn/wp-content/uploads/2023/11/z5487912142212_1c2e8107fd783ef7c34563165d5adb58.jpg
+20,canh_chua,Canh chua,Sour soup,dish,40,4.0,4.0,1.0,350,1.0,True,https://delightfulplate.com/wp-content/uploads/2024/05/Vietnamese-Sour-Shrimp-Soup-Recipe-Canh-Chua-Tom.jpg
+21,cao_lau,Cao lầu,Hoi An noodles,dish,130,7.0,18.0,3.5,400,1.0,True,https://lasiestahoianresort.com/wp-content/uploads/2025/08/Cao-Lau-Hoi-An.jpg
+22,chao_long,Cháo lòng,Rice porridge with offal,dish,80,5.0,9.0,3.0,450,1.0,True,https://www.lorca.vn/wp-content/uploads/2024/10/2.jpeg
+23,com_tam,Cơm tấm,Broken rice with grilled pork,dish,155,6.6,19.5,4.8,450,0.8,True,https://cdn.tgdd.vn/Files/2021/08/16/1375565/cach-nau-com-tam-suon-bi-cha-tai-nha-ngon-nhu-ngoai-tiem-202108162244282026.jpg
+24,goi_cuon,Gỏi cuốn,Fresh spring rolls,dish,120,6.0,18.0,2.5,120,0.8,True,https://images.squarespace-cdn.com/content/v1/5ea5f3913b0ccf06d0ec2563/1653663095716-S8VN8IXN7FY9975WSFXV/TSO_Summer+Roll_4x5+%284%29.jpg
+25,hu_tieu,Hủ tiếu,Pork noodle soup,dish,80,5.0,12.0,1.5,450,1.0,True,https://cdn.tuoitre.vn/471584752817336320/2024/4/21/base64-17136964285302059054300.jpeg
+26,mi_quang,Mì Quảng,Quang turmeric noodles,dish,115,4.8,14.3,4.3,470,1.0,True,https://danangfantasticity.com/wp-content/uploads/2024/04/cach-thuong-thuc-mot-to-mi-quang-dung-dieu-nguoi-da-nang.jpg
+27,nem_chua,Nem chua,Fermented pork sausage,dish,160,17.0,8.0,7.0,60,1.0,True,https://static.vinwonders.com/production/gia-nem-chua-o-thanh-hoa.jpg
+28,pho,Phở,Beef noodle soup,dish,83,5.0,10.0,2.5,600,1.0,True,https://bepmina.vn/wp-content/uploads/2021/12/thuong-thuc-pho-bo-ha-noi.jpeg
+29,xoi_xeo,Xôi xéo,Sticky rice with mung bean and fried shallot,dish,230,5.0,38.0,6.0,150,0.9,True,https://saigonamthuc.vn/wp-content/uploads/2024/05/280127941_5410228699021949_5433458930162694380_n.jpg
+30,com_trang,Cơm trắng,Steamed white rice,staple,130,2.7,28.0,0.3,180,0.75,True,https://media.vov.vn/sites/default/files/styles/large/public/2023-07/com_trang_co_thuc_su_tot_cho_suc_khoe1.png.jpg
+31,bun_tuoi,Bún tươi,"Plain rice vermicelli, cooked",staple,110,1.8,24.0,0.2,200,0.7,True,https://www.misslinh.com/wp-content/uploads/2023/05/Ban-sao-cua-Bun-tuoi-500g.3-scaled.jpg
+32,banh_mi_khong,Bánh mì không,Plain baguette roll,staple,270,9.0,54.0,2.0,80,0.4,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_2_19_638439752989922005_cach-lam-banh-mi-khong-can-bot-no-2.jpg
+33,khoai_lang_luoc,Khoai lang luộc,Boiled sweet potato,staple,76,1.4,17.7,0.1,150,1.0,True,https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/05/11/1778483111820_khoai-lang-luoc-kim-ngoan-1645.png
+34,bap_luoc,Bắp luộc,Boiled corn,staple,96,3.4,21.0,1.5,150,1.0,True,https://chuoixanh.com/wp-content/uploads/2022/09/Thanh-pham-ngo-luoc-trong-lo-vi-song-2048x1536.jpg
+35,khoai_tay_chien,Khoai tây chiên,French fries,staple,312,3.4,41.0,15.0,120,0.45,True,https://bepmina.vn/wp-content/uploads/2021/07/cach-lam-khoai-tay-chien-scaled.jpeg
+36,trung_luoc,Trứng luộc,Boiled egg,protein,155,12.6,1.1,10.6,50,1.0,True,https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/3/30/luoc-trung-long-dao-bao-nhieu-phut-de-deo-ngay-khong-tanh-2259.png?width=0&s=pDz83Npze1uAfCj41APEaw
+37,trung_chien,Trứng chiên,Fried egg,protein,196,13.6,0.8,15.0,46,1.0,True,https://bepmina.vn/wp-content/uploads/2021/12/chien-trung-scaled.jpeg
+38,thit_heo_luoc,Thịt heo luộc,Boiled pork slices,protein,230,26.0,0.0,14.0,100,0.8,True,https://cookbeo.com/media/2020/09/thit-luoc/thit-luoc.jpg
+39,thit_kho,Thịt kho,Braised pork,protein,220,14.0,5.0,16.0,120,1.0,True,https://i0.wp.com/scruffandsteph.com/wp-content/uploads/2021/01/Thit-Kho-1.jpg?fit=4000%2C6000&ssl=1
+40,suon_nuong,Sườn nướng,Grilled pork chop,protein,250,25.0,5.0,14.0,120,1.0,True,https://bepmina.vn/wp-content/uploads/2023/02/mon-suon-nuong-bbq-scaled.jpeg
+41,ga_luoc,Gà luộc,Boiled chicken,protein,190,27.0,0.0,9.0,120,0.9,True,https://bepmina.vn/wp-content/uploads/2021/08/cach-luoc-uc-ga-ngon.jpeg
+42,ga_ran,Gà rán,Fried chicken,protein,270,20.0,9.0,17.0,150,0.9,True,https://bloganchoi.com/wp-content/uploads/2020/07/thanh-pham-ga-ran-kfc.jpg
+43,bo_xao,Bò xào,Stir-fried beef,protein,200,20.0,5.0,11.0,100,0.8,True,https://bepmina.vn/wp-content/uploads/2023/06/thit-bo-xao-mang-chua-scaled.jpeg
+44,ca_chien,Cá chiên,Fried fish,protein,220,20.0,6.0,13.0,120,1.0,True,https://bepmina.vn/wp-content/uploads/2022/11/ca-ro-dong-chien-gion.jpeg
+45,ca_hap,Cá hấp,Steamed fish,protein,120,21.0,0.0,4.0,150,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_8_638376342151080763_ca-hap-xi-dau-thumb.jpg
+46,tom_luoc,Tôm luộc,Boiled shrimp,protein,99,24.0,0.2,0.3,100,0.7,True,https://i.vietgiaitri.com/2023/3/15/luoc-tom-cu-dung-loai-nuoc-nay-thit-mem-ngot-khong-bi-teo-het-sach-mui-tanh-bao-do-dep-nhu-nha-hang-809-6864590.jpg
+47,dau_hu_chien,Đậu hũ chiên,Fried tofu,protein,260,16.0,9.0,18.0,100,0.8,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/cach_lam_dau_hu_chien_sa_bang_noi_chien_khong_dau_e4009ebbe5.jpeg
+48,dau_hu_trang,Đậu hũ trắng,Plain tofu,protein,80,8.0,2.0,4.8,100,1.0,True,https://satrafoods.com.vn/uploads/Images/mon-ngon-moi-ngay/dau-phu-trang.jpg
+49,cha_lua,Chả lụa,Vietnamese pork roll,protein,190,16.0,6.0,11.0,60,1.0,True,https://dacsanmienque.net/wp-content/uploads/2020/12/cha_lua_gio_lua_truyen_thong_binh_dinh_2-scaled.jpg
+50,rau_muong_xao,Rau muống xào,Stir-fried water spinach,vegetable,60,3.0,4.0,3.5,100,0.5,True,https://afamilycdn.com/150157425591193600/2024/7/24/rau-muong-xao-toi-ava-1721806928877121517222.jpg
+51,rau_luoc,Rau luộc,Boiled leafy greens,vegetable,25,2.0,3.5,0.3,100,0.5,True,https://inauanngon.com/wp-content/uploads/2023/11/anh-1.jpg
+52,canh_rau,Canh rau,Vegetable soup,vegetable,25,1.5,3.5,0.5,250,1.0,True,https://bepmina.vn/wp-content/uploads/2021/11/canh-rau-den-nau-tom.jpeg
+53,dua_leo,Dưa leo,"Cucumber, raw",vegetable,15,0.7,3.6,0.1,80,0.9,True,https://dripcare.vn/public/uploads/all/dua-leo-bao-nhieu-calo1-667251e346746.jpeg
+54,ca_chua,Cà chua,"Tomato, raw",vegetable,18,0.9,3.9,0.2,100,0.95,True,https://bloganchoi.com/wp-content/uploads/2016/06/ca-chua-dep.jpg
+55,rau_song,Rau sống,Fresh lettuce and herbs,vegetable,15,1.4,2.9,0.2,50,0.25,True,https://www.lorca.vn/wp-content/uploads/2022/11/salad-spinner.jpg
+56,chuoi,Chuối,Banana,fruit,89,1.1,22.8,0.3,100,0.95,True,https://cdn.mucwomen.com/wp-content/uploads/2022/10/25222708/cach-nau-chuoi-xanh-7-scaled.jpg
+57,cam,Cam,Orange,fruit,47,0.9,11.8,0.1,130,0.95,True,https://i5.walmartimages.com/seo/Outdoor-Cam-Stick-Cam-Weather-restant-home-business-security-camera-outdoor-ready-Live-View-Color-Night-Vion-Two-Way-Talk-motion-alerts-Works-Alexa-W_18e9792e-80b9-4140-ab32-927451b42805.db4a8b88910291b1da959a9b0cd6e48c.jpeg
+58,tao,Táo,Apple,fruit,52,0.3,13.8,0.2,180,0.8,True,https://www.traicaytonyteo.com/uploads/source/tao-ambrosia-3-min.jpg
+59,xoai,Xoài,Mango,fruit,60,0.8,15.0,0.4,165,1.0,True,https://trinongviet.vn/content/images/2025/06/qu----1.jpg
+60,dua_hau,Dưa hấu,Watermelon,fruit,30,0.6,7.6,0.2,200,0.95,True,https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2025/8/25/header-banner-dua-hau-1756121712074-17561217139051000295160-0-0-1250-2000-crop-17561220185601605116224.jpg
+61,thanh_long,Thanh long,Dragon fruit,fruit,60,1.2,13.0,0.4,200,0.95,True,https://ahabeyou.com/wp-content/uploads/2024/05/mon-ngon-voi-thanh-long-do-1.jpg
+62,du_du,Đu đủ,Papaya,fruit,43,0.5,11.0,0.3,150,0.95,True,https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/blogs/2147497214/images/hrS3j9eR5y8u8bjcl4lJ_B09F17FA-ACA9-4DC3-9168-51D61D7E9621.jpg
+63,oi,Ổi,Guava,fruit,68,2.6,14.3,1.0,150,0.9,True,https://img.freepik.com/premium-psd/highresolution-image-whole-sliced-guava-highlighting-pink-flesh-green-skin-tropical_984027-260241.jpg?w=2000
+64,nuoc_loc,Nước lọc,Water,drink,0,0.0,0.0,0.0,250,1.0,True,https://huynhphatwater.com/storage/uploads/images/4-Lavie-500ml.jpg
+65,ca_phe_den_da,Cà phê đen đá,"Iced black coffee, no sugar",drink,2,0.1,0.3,0.0,200,1.0,True,https://cdn.tgdd.vn/Products/Images/2524/306494/bhx/ca-phe-den-da-the-coffee-house-224g-202305091543325482.jpg
+66,ca_phe_sua_da,Cà phê sữa đá,Iced coffee with condensed milk,drink,70,1.5,12.0,1.8,250,1.0,True,https://i.pinimg.com/originals/f1/7c/1c/f17c1c2e80db9107373518ffdc81a93e.jpg
+67,tra_sua,Trà sữa,"Milk tea, sweetened",drink,70,0.8,13.0,1.8,350,1.0,True,https://img6.thuthuatphanmem.vn/uploads/2022/09/27/anh-nen-tra-sua_094648903.png
+68,nuoc_ngot,Nước ngọt,Soft drink,drink,42,0.0,10.6,0.0,330,1.0,True,https://product.hstatic.net/1000141988/product/nuoc_ngot_pepsi_lon_320_ml_415ef91bdb15487ab3079155c3635f66.jpg
+69,nuoc_cam,Nước cam,Orange juice,drink,45,0.7,10.4,0.2,250,1.0,True,https://images2.thanhnien.vn/528068263637045248/2025/8/19/nuoc-cam-4-1755621363001351405584.png
+70,nuoc_mia,Nước mía,Sugarcane juice,drink,68,0.2,17.0,0.1,300,1.0,True,https://cdn.tiemchunglongchau.com.vn/nuoc_mia_co_tac_dung_gi_voi_suc_khoe_va_me_bau_1_f724ae1264.png
+71,bia,Bia,Beer,drink,43,0.5,3.6,0.0,330,1.0,True,https://hangtot247.com/images/products/2024/04/17/unnamed-607.jpg
+72,bun_cha,Bún chả,Grilled pork patties with vermicelli,dish,150,8.5,17.0,5.5,450,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_12_638406880045931692_cach-lam-bun-cha-ha-noi-0.jpg
+73,bun_cha_ca,Bún chả cá,Fish cake noodle soup,dish,84,5.5,11.0,2.0,500,1.0,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/10/bi-quyet-nau-bun-cha-ca-nha-trang-dai-ngon-nuoc-dung-trong-vat.jpg
+74,bun_oc,Bún ốc,Snail noodle soup,dish,76,4.5,10.0,2.0,500,1.0,True,https://bepmina.vn/wp-content/uploads/2022/08/bun-oc-ha-noi.jpeg
+75,bun_ca,Bún cá,Fish noodle soup,dish,80,5.5,10.0,2.0,500,1.0,True,https://giavinguyenduc.com/wp-content/uploads/2023/04/Bun-ca-ro-dong-1-scaled.jpg
+76,bun_moc,Bún mọc,Pork meatball noodle soup,dish,86,5.0,11.0,2.5,500,1.0,True,https://cookbeo.com/media/2021/06/bun-moc/bun-moc-4x3.jpg
+77,bun_thang,Bún thang,"Hanoi chicken, egg and pork noodle soup",dish,80,5.5,9.0,2.5,500,1.0,True,https://cookbeo.com/media/2021/07/bun-thang/thumbnails/bun-thang-5x7-1200.jpg
+78,bun_cha_gio,Bún chả giò,Vermicelli with fried spring rolls,dish,170,6.0,22.0,6.5,400,1.0,True,"https://i0.wp.com/scruffandsteph.com/wp-content/uploads/2017/10/spring-roll-noodles-in-nuoc-mam-1-12.jpg?fit=3664,3664&ssl=1"
+79,bun_bo_nam_bo,Bún bò Nam Bộ,Southern dry beef vermicelli salad,dish,150,9.0,16.0,5.5,400,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/bun_bo_nam_bo_0_1_1_3b156ce675.jpg
+80,bun_nuoc_leo,Bún nước lèo,Soc Trang fish broth noodle soup,dish,80,5.0,10.0,2.2,500,1.0,True,https://i.pinimg.com/originals/ed/3d/1f/ed3d1f8a9c459508b01a84ed37c2cc8f.jpg
+81,bun_quay,Bún quậy,Phu Quoc stirred noodle soup,dish,95,5.0,12.0,3.0,450,1.0,True,"https://ik.imagekit.io/tvlk/blog/2023/04/bun-quay-4-1024x682.jpg?tr=dpr-2,w-675"
+82,mien_ga,Miến gà,Chicken glass noodle soup,dish,66,5.0,8.0,1.5,450,1.0,True,https://bepmina.vn/wp-content/uploads/2021/08/mien-ga-mang-kho-scaled.jpeg
+83,mien_luon,Miến lươn,Eel glass noodle soup,dish,87,6.0,9.0,3.0,450,1.0,True,https://bepmina.vn/wp-content/uploads/2023/05/mien-luon-xao-gion.jpeg
+84,mien_xao,Miến xào,Stir-fried glass noodles,dish,160,5.0,26.0,4.0,200,0.7,True,https://bepmina.vn/wp-content/uploads/2021/08/cach-lam-mien-xao-cua-scaled.jpeg
+85,pho_ga,Phở gà,Chicken noodle soup,dish,66,5.0,8.0,1.5,550,1.0,True,https://tiki.vn/blog/wp-content/uploads/2023/07/nguyen-lieu-nau-pho-ga-1-1920x1524.jpg
+86,pho_cuon,Phở cuốn,Pho rolls with beef and herbs,dish,148,6.0,22.0,4.0,150,0.8,True,https://tiki.vn/blog/wp-content/uploads/2023/09/Nx9xhkoIqs8mFE85I2eJsSfVvcxgUmVlI3srO-Dt4tnmzzXmL3pqkeR6VIx4KLb8DTMbAoO-A9FBiLL7SxPRKeID48cKRv6cSCusLNmGoXFcK8_cnRqqcqQiBXH_UAv71_Z80oCrCbOS-MCggBFPLw.png
+87,pho_xao,Phở xào bò,Stir-fried pho noodles with beef,dish,189,8.0,28.0,5.0,300,0.8,True,https://thucphamantoan.net/wp-content/uploads/2023/06/Cach-Lam-Mon-Pho-Xao-Thit-Bo-Thom-Ngon-Het-Nha-Hang-2.png
+88,hu_tieu_nam_vang,Hủ tiếu Nam Vang,Phnom Penh style noodle soup,dish,86,5.5,12.0,1.8,450,1.0,True,https://bepmina.vn/wp-content/uploads/2021/05/cach-nau-hu-tieu-nam-vang.jpeg
+89,hu_tieu_kho,Hủ tiếu khô,Dry pork noodles with broth on the side,dish,140,7.0,20.0,3.5,350,0.8,True,https://gocamthuc.acecookvietnam.vn/wp-content/uploads/2024/05/Hu-tieu-kho-zoom.png
+90,hu_tieu_bo_kho,Hủ tiếu bò kho,Beef stew noodle soup,dish,99,6.0,13.0,2.5,500,1.0,True,https://cupofyum.com/uploads/images/000/162/275/162275-hu-tieu-bo-khopho-bo-kho-vietnamese-beef-stew-noodles-46c3246fdf5bafc7b07c7eb9b1a3980b.jpg
+91,mi_vit_tiem,Mì vịt tiềm,Braised duck noodle soup,dish,96,6.0,10.0,3.5,550,1.0,True,https://trogiupnhanh.com/wp-content/uploads/2020/11/mi-vit-tiem.jpg
+92,mi_hoanh_thanh,Mì hoành thánh,Wonton noodle soup,dish,105,6.0,14.0,2.8,450,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_9_638324854208523532_hoanh-thanh.jpg
+93,mi_xao_gion,Mì xào giòn,Crispy fried noodles with topping,dish,184,6.0,22.0,8.0,300,0.5,True,https://images2.thanhnien.vn/528068263637045248/2023/9/30/b988e9f864dbb085e9ca-16960786450661887857623.jpg
+94,mi_goi,Mì gói,Instant noodle soup,dish,89,2.0,13.0,3.2,450,1.0,True,https://acecookvietnam.vn/wp/wp-content/uploads/2025/06/3D-GOI-HAO-100-tachnen.png
+95,mi_goi_trung,Mì gói trứng,Instant noodle soup with egg,dish,105,4.0,12.0,4.5,500,1.0,True,https://i.pinimg.com/originals/09/ba/39/09ba39b1cd8d62a0e919a13039a6905e.jpg
+96,nui_xao_bo,Nui xào bò,Stir-fried macaroni with beef,dish,169,7.0,24.0,5.0,250,0.7,True,https://www.cooking-therapy.com/wp-content/uploads/2025/11/Nui-Xao-Bo-2.jpg
+97,banh_da_cua,Bánh đa cua,Hai Phong crab noodle soup,dish,80,5.0,10.0,2.2,500,1.0,True,http://www.savourydays.com/wp-content/uploads/2019/02/banhdacua_final.jpg
+98,banh_canh_cua,Bánh canh cua,Crab thick noodle soup,dish,92,5.0,14.0,1.8,450,1.0,True,https://hotdealmuasam.com/wp-content/uploads/2023/12/banh-canh-cua-ngon.png
+99,banh_canh_cha_ca,Bánh canh chả cá,Fish cake thick noodle soup,dish,95,5.0,15.0,1.5,450,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_6_638374599571716615_banh-canh-cha-ca.jpg
+100,ramen,Mì ramen,Ramen noodle soup,dish,91,5.0,11.0,3.0,500,1.0,True,https://focusasiatravel.vn/wp-content/uploads/2020/04/tonkotsu-ramen-nhat-ban.jpg
+101,sup_cua,Súp cua,Crab and egg soup,dish,54,4.0,6.0,1.5,250,1.0,True,https://jenhdao.com/wp-content/uploads/2023/03/IMG_4835_jpg-scaled.jpg
+102,lau_thai,Lẩu Thái,Thai-style hotpot with broth,dish,56,5.0,4.0,2.2,600,1.0,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/10/Hinh-bia-5.jpg
+103,lau_mam,Lẩu mắm,Fermented fish hotpot,dish,61,5.0,4.0,2.8,600,1.0,True,https://inhat.vn/wp-content/uploads/2020/10/lau-mam-can-tho-10.jpg
+104,lau_nam,Lẩu nấm,Mushroom hotpot,dish,38,3.0,3.0,1.5,600,1.0,True,https://www.lorca.vn/wp-content/uploads/2023/12/1.jpg
+105,chao_ga,Cháo gà,Chicken rice porridge,dish,60,4.0,8.0,1.3,450,1.0,True,https://tiki.vn/blog/wp-content/uploads/2023/04/image14-1920x1281.jpg
+106,chao_trang,Cháo trắng,Plain rice porridge,dish,45,1.0,10.0,0.1,400,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/chao_trang_la_dua_02cf35ebdf.jpg
+107,chao_suon,Cháo sườn,Pork rib rice porridge,dish,70,4.5,9.0,1.8,450,1.0,True,https://image.thanhnien.vn/Uploaded/congthang/2022_12_28/15a-chao-suon-8067.jpg
+108,chao_ca,Cháo cá,Fish rice porridge,dish,66,5.0,8.0,1.5,450,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_18_638412010244340384_chao-ca-tram-0.jpg
+109,banh_hoi,Bánh hỏi,Fine rice vermicelli bundles,dish,121,2.2,27.0,0.5,150,0.6,True,https://www.lorca.vn/wp-content/uploads/2023/08/1-15-scaled.jpg
+110,banh_hoi_heo_quay,Bánh hỏi heo quay,Bánh hỏi with roast pork,dish,167,7.0,20.0,6.5,250,0.8,True,https://afamilycdn.com/150157425591193600/2024/7/23/448215033-8230249010332490-3075469590494926830-n-78199217044297794948388-1721733108693-17217331092881590869259.jpg
+111,com_chien_duong_chau,Cơm chiên Dương Châu,Yangzhou fried rice,dish,181,5.0,28.0,5.5,300,0.7,True,https://thuvienamthuc.vn/upload/images/2018/10/10/com-chien-duong-chau.jpg
+112,com_chien_trung,Cơm chiên trứng,Egg fried rice,dish,173,5.0,27.0,5.0,300,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_23_638336575818808816_cach-lam-com-chien-trung-thumb.jpg
+113,com_ga,Cơm gà,Chicken rice,dish,123,8.8,17.0,2.8,365,0.8,True,https://danangbest.com/upload_content/com-ga-hoi-an-1.webp
+114,com_suon,Cơm sườn,Rice with grilled pork chop,dish,186,9.0,25.0,5.5,450,0.8,True,https://cdn.eva.vn/upload/3-2025/images/lienntt1/com_tam_suon_op_la_b0fc5fcbda6b4ffa819832a28ee796ec-1758178612-736-width1430height1430.jpg
+115,com_tam_suon_bi_cha,Cơm tấm sườn bì chả,"Broken rice with pork chop, shredded pork skin and egg meatloaf",dish,190,10.0,23.0,6.5,500,0.8,True,https://cookbeo.com/media/2021/10/com-tam/thumbnails/com-tam-5x7-1200.jpg
+116,com_hen,Cơm hến,Hue baby clam rice,dish,131,6.0,19.0,3.5,300,0.9,True,https://static.vinwonders.com/production/com-hen-hue-topbanner.jpg
+117,com_chay,Cơm cháy,Crispy rice crust,dish,398,7.0,70.0,10.0,50,0.2,True,https://tiki.vn/blog/wp-content/uploads/2023/10/com-chay-cha-bong.jpg
+118,xoi_man,Xôi mặn,Savory sticky rice with pork and sausage,dish,206,6.0,32.0,6.0,200,0.9,True,https://www.lorca.vn/wp-content/uploads/2024/04/306476564_2327169237448664_5172636491687992051_n.jpg
+119,xoi_gac,Xôi gấc,Red gac sticky rice,dish,192,3.5,40.0,2.0,150,0.9,True,https://jenhdao.com/wp-content/uploads/2023/01/IMG_3036-scaled.jpg
+120,xoi_ngo,Xôi ngô,Sticky rice with corn,dish,204,4.0,38.0,4.0,150,0.9,True,https://cdn.tgdd.vn/2021/09/CookDish/cach-nau-xoi-ngo-ngot-vua-thom-ngon-vua-dep-mat-cho-bua-sang-avt-1200x676.jpg
+121,xoi_lac,Xôi lạc,Sticky rice with peanuts,dish,200,5.0,36.0,4.0,150,0.9,True,https://xoidatbac.vn/wp-content/uploads/2025/10/z6340561123722_b53c5c4e0b527b7ccb0164a12f5656fb.jpg
+122,xoi_vo,Xôi vò,Sticky rice with mung bean paste,dish,199,5.0,37.0,3.5,150,0.9,True,https://tamphucky.com/wp-content/uploads/2024/11/464876220_2200053707034244_7909880632405041904_n.jpg
+123,xoi_ga,Xôi gà,Sticky rice with shredded chicken,dish,218,10.0,30.0,6.5,250,0.9,True,https://img.onelife.vn/_Xe7wi-j0XRYH6w9-gusVC4xVYTorhUfwL49VRbdh-A/rs:fit:1000:1000:1/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL29uZWxpZmUtcHVibGljL1hvaV9nYV9kMzlkNzFiYjQxL1hvaV9nYV9kMzlkNzFiYjQxLmpwZw.webp
+124,xoi_trang,Xôi trắng,Plain sticky rice,dish,153,3.0,32.0,1.5,150,0.9,True,https://product.hstatic.net/200000561069/product/topping_lau-30_f0e5937c170a462fb644c86d8c1134e4_master.jpg
+125,cha_gio,Chả giò,Fried spring rolls,dish,259,9.0,22.0,15.0,100,0.5,True,https://vietnamnomad.com/wp-content/uploads/2022/08/Cha-Gio-Vietnamese-egg-rolls-Vietnamnomad.jpg
+126,nem_nuong,Nem nướng,Grilled pork sausage skewers,dish,199,15.0,10.0,11.0,120,0.9,True,https://vietlongfoods.com/wp-content/uploads/2026/02/cach-lam-nem-nuong.jpg
+127,bo_bia,Bò bía,Jicama and sausage rice paper rolls,dish,131,3.5,18.0,5.0,100,0.7,True,https://img.handmadev.com/photos/2024/06/cong-thuc-lam-mon-bo-bia.jpg
+128,banh_trang_tron,Bánh tráng trộn,Rice paper salad mix,dish,180,6.0,30.0,4.0,150,0.5,True,http://www.savourydays.com/wp-content/uploads/2022/02/1-1-scaled.jpg
+129,banh_trang_cuon_thit_heo,Bánh tráng cuốn thịt heo,Rice paper wraps with boiled pork,dish,120,7.0,15.0,3.5,250,0.7,True,http://eqn.com.vn/wp-content/uploads/2025/05/mon-banh-trang-cuon-thit-heo-da-nang-2.jpg
+130,banh_uot,Bánh ướt,Steamed rice sheets,dish,130,3.0,25.0,2.0,200,0.9,True,https://bachhoabaobi.com/uploads/source/banner/danh-muc-theo-nganh-nghe/banh-uot.jpg
+131,banh_uot_thit_nuong,Bánh ướt thịt nướng,Steamed rice sheets with grilled pork,dish,152,6.0,24.0,3.5,300,0.9,True,https://media.tripmap.vn/marketplace/recipes/2026/03/banh-uot-thit-nuong-featured-1773616125-0-spaz-full.webp
+132,banh_bao,Bánh bao,Steamed bun with pork filling,dish,226,8.0,35.0,6.0,150,0.5,True,https://jenhdao.com/wp-content/uploads/2022/12/IMG_1884-scaled.jpg
+133,banh_cam,Bánh cam,Fried sesame sweet rice ball,dish,330,6.0,45.0,14.0,80,0.6,True,https://i.pinimg.com/originals/f0/3d/54/f03d54ee148c7101929e31f7ba4ef28a.jpg
+134,banh_tieu,Bánh tiêu,Hollow fried sesame bread,dish,342,6.0,48.0,14.0,80,0.3,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_27_638339631838159055_banhs-tieeu-xong.jpg
+135,banh_pate_so,Bánh patê sô,Flaky pastry with pork pâté,dish,339,6.0,36.0,19.0,100,0.5,True,https://www.savorysweetspoon.com/wp-content/uploads/2023/01/Pate-Chaud-19.jpg
+136,banh_gai,Bánh gai,Black leaf sticky rice cake,dish,219,4.0,44.0,3.0,100,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_22_638335906071047696_banh-gai.jpg
+137,banh_it,Bánh ít,Sticky rice cake with mung bean filling,dish,201,4.0,35.0,5.0,100,1.0,True,https://afamilycdn.com/150157425591193600/2022/12/11/banh-it-1670726882955210876104-1670749898184-16707498986661605393298.jpg
+138,banh_nam,Bánh nậm,Hue flat steamed rice dumpling,dish,139,4.0,24.0,3.0,100,1.0,True,https://cdn.tasteatlas.com/images/dishes/4a86b0e3d42e4802be75d3b99d447816.jpg
+139,banh_loc_la,Bánh lọc lá,Banana leaf tapioca dumpling,dish,162,5.0,30.0,2.5,100,1.0,True,https://quangbinhtravel.vn/wp-content/uploads/2025/08/banh-bot-loc1.jpg
+140,banh_khoai,Bánh khoái,Hue crispy pancake,dish,225,7.0,20.0,13.0,150,0.6,True,https://bepmina.vn/wp-content/uploads/2021/04/cach-lam-banh-khoai-tep-thanh-hoa.jpeg
+141,banh_da_lon,Bánh da lợn,Layered steamed pandan cake,dish,150,2.0,30.0,2.5,100,1.0,True,https://www.lorca.vn/wp-content/uploads/2023/09/1-62.jpg
+142,banh_bo,Bánh bò,Sweet steamed rice cake,dish,188,3.0,35.0,4.0,100,0.5,True,https://www.lorca.vn/wp-content/uploads/2024/03/2-2.jpg
+143,banh_troi_nuoc,Bánh trôi nước,Glutinous rice balls in ginger syrup,dish,175,3.0,35.0,2.5,150,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_3_18_638463549465124912_banhtroi.jpg
+144,banh_tom,Bánh tôm,Fried shrimp and sweet potato fritter,dish,279,8.0,28.0,15.0,80,0.4,True,https://www.lorca.vn/wp-content/uploads/2025/05/5-scaled.webp
+145,banh_bot_chien,Bánh bột chiên,Fried rice flour cake with egg,dish,252,7.0,38.0,8.0,200,0.8,True,https://afamilycdn.com/150157425591193600/2024/7/9/448547184-8238946362796088-1662440734143004656-n-87755614358372096638165-1720495969600-17204959697262054051602.jpg
+146,banh_trang_me,Bánh tráng mè,Sesame rice cracker,dish,384,8.0,70.0,8.0,20,0.2,True,https://batron.vn/wp-content/uploads/2023/12/Asset-3-1.png
+147,banh_trang,Bánh tráng,Dry rice paper,staple,329,0.5,81.0,0.3,16,0.3,True,https://cdn3.ivivu.com/2024/02/lang-banh-trang-thuan-hung-ivivu2.jpg
+148,banh_mi_op_la,Bánh mì ốp la,Baguette with fried egg,dish,229,9.0,28.0,9.0,220,0.4,True,https://www.cooking-therapy.com/wp-content/uploads/2025/09/Banh-Mi-Op-La-5-1456x2184.jpg
+149,banh_mi_thit_nguoi,Bánh mì thịt nguội,Baguette with cold cuts and pâté,dish,257,10.0,34.0,9.0,200,0.4,True,https://helenrecipes.com/wp-content/uploads/2012/09/P1080741.jpg
+150,banh_mi_thit_nuong,Bánh mì thịt nướng,Baguette with grilled pork,dish,248,11.0,33.0,8.0,200,0.4,True,https://asianinspirations.com.au/wp-content/uploads/2018/07/R00646_Banh-Mi-Thit-Nuong.jpg
+151,banh_mi_xiu_mai,Bánh mì xíu mại,Baguette with pork meatballs in tomato sauce,dish,232,10.0,30.0,8.0,200,0.5,True,https://gelarecipes.com/wp-content/uploads/2026/03/B-Nh-M-X-U-M-Recipe.jpg
+152,banh_mi_bo_kho,Bánh mì bò kho,Beef stew with baguette,dish,150,8.0,17.0,5.5,350,0.8,True,https://preview.redd.it/0b5axc6x6hr91.jpg?auto=webp&s=44e32958af0be39e255de24cc1d445da3585d34d
+153,banh_mi_chao,Bánh mì chảo,"Skillet with egg, pâté, sausage and bread",dish,186,9.0,15.0,10.0,350,0.7,True,https://monngonmoingay.com/wp-content/uploads/2025/10/BANH-MI-CHAO.png
+154,xien_thit_nuong,Xiên thịt nướng,Grilled meat skewer,dish,232,18.0,4.0,16.0,80,0.9,True,https://bepmina.vn/wp-content/uploads/2023/03/thit-xien-nuong-noi-chien-khong-dau.jpeg
+155,ca_vien_chien,Cá viên chiên,Fried fish balls,dish,254,10.0,22.0,14.0,100,0.7,True,https://mrpokki.com/uploads/source/hinh-mon-buffet/ca-vien-chien-nuoc-mam-img-2535.jpg
+156,bo_vien,Bò viên,Beef balls,dish,166,11.0,8.0,10.0,100,0.9,True,https://tvpfood.com/wp-content/uploads/2024/11/2_3b15cb8ca4b54e818961c6ffeb95cb8c1.jpg
+157,pizza,Pizza,Pizza,dish,266,11.0,33.0,10.0,120,0.5,True,https://static.vecteezy.com/system/resources/previews/053/618/714/large_2x/close-up-of-pepperoni-pizza-slice-being-lifted-showing-toppings-in-detailrealistic-food-photo.jpg
+158,hamburger,Hamburger,Hamburger,dish,249,12.0,30.0,9.0,200,0.4,True,https://static.vecteezy.com/system/resources/previews/072/649/238/non_2x/a-hamburger-with-cheese-lettuce-and-tomato-on-a-wooden-plate-free-photo.jpg
+159,hotdog,Hotdog,Hot dog,dish,255,10.0,20.0,15.0,120,0.5,True,https://kokkerellenmetsuus.nl/wp-content/uploads/2023/04/C-Broodje-hotdog-Kokkerellen-met-Suus-scaled.jpg
+160,sandwich_trung,Sandwich trứng,Egg sandwich,dish,250,10.0,30.0,10.0,150,0.5,True,https://giavichinsu.com/wp-content/uploads/2025/05/banh-mi-sandwich-kep-trung-04.jpg
+161,mi_y_sot_bo_bam,Mì Ý sốt bò bằm,Spaghetti bolognese,dish,149,6.0,20.0,5.0,300,0.8,True,https://product.hstatic.net/1000245833/product/mama12324-2_master.jpg
+162,sushi,Sushi,Sushi rolls,dish,150,5.0,28.0,2.0,150,0.9,True,https://schoolofsushi.com/wp-content/uploads/2022/11/Wat-zit-er-in-sushi-header.jpg
+163,canh_bi_do,Canh bí đỏ,Pumpkin soup,dish,31,1.5,5.0,0.5,300,1.0,True,https://bepmina.vn/wp-content/uploads/2021/08/canh-bi-do-tom-kho-scaled.jpeg
+164,canh_kho_qua_nhoi_thit,Canh khổ qua nhồi thịt,Stuffed bitter melon soup,dish,50,4.0,3.0,2.5,300,1.0,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/12/meo-nau-canh-kho-qua-nhoi-thit-khong-dang.jpg
+165,canh_bau,Canh bầu,Bottle gourd soup,dish,33,2.0,4.0,1.0,300,1.0,True,https://i0.wp.com/katiestestkitchen.com/wp-content/uploads/2019/04/20190411_123242.jpg?fit=1600%2C1200&ssl=1
+166,canh_rau_ngot,Canh rau ngót,Sweet leaf and minced pork soup,dish,35,3.0,3.0,1.2,300,1.0,True,https://afamilycdn.com/150157425591193600/2022/7/16/rau-ngot-nhat-nau-thit-bam-4x5-1657964287302808737785.jpg
+167,canh_trung_ca_chua,Canh trứng cà chua,Tomato and egg soup,dish,46,3.5,3.0,2.2,300,1.0,True,https://bepmina.vn/wp-content/uploads/2021/09/cach-nau-canh-ca-chua-trung.jpeg
+168,canh_mong_toi,Canh mồng tơi,Malabar spinach soup,dish,31,2.0,4.0,0.8,300,1.0,True,https://bepmina.vn/wp-content/uploads/2021/11/canh-mong-toi-nau-tom-scaled.jpeg
+169,canh_xuong_ham_cu,Canh xương hầm củ,Pork bone and root vegetable soup,dish,63,4.0,5.0,3.0,350,1.0,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/12/cach-lam-canh-cu-sen-ham-xuong-ong-heo-ngot-thanh-bo-duong.png
+170,thit_ba_chi_nuong,Thịt ba chỉ nướng,Grilled pork belly,protein,328,17.0,2.0,28.0,100,0.9,True,https://pos.nvncdn.com/867afd-52643/art/20221006_DFpSVlOqFVz8EAnS9qldl8Ow.jpg
+171,thit_nuong,Thịt nướng,Grilled marinated pork,protein,221,20.0,6.0,13.0,100,0.9,True,https://www.cooking-therapy.com/wp-content/uploads/2023/08/Bun-Thit-Nuong-09-2048x1365.jpg
+172,thit_ram,Thịt rim,Caramelised pork,protein,226,17.0,8.0,14.0,100,1.0,True,https://cdn.24h.com.vn/upload/4-2024/images/2024-10-28/464639755_8448482485268534_1996781542364049660_n-1730083952-170-width1536height2048.jpg
+173,thit_kho_trung,Thịt kho trứng,Braised pork and eggs,protein,185,12.0,5.0,13.0,150,1.0,True,https://cdn.24h.com.vn/upload/2-2024/images/2024-06-07/Ky-thi-tot-nghiep-sap-den-gan-chi-em-nau-mon-nay-de-boi-bo-tri-nao-cho-con-minh-0-1717742740-520-widthheight.webp
+174,suon_xao_chua_ngot,Sườn xào chua ngọt,Sweet and sour pork ribs,protein,232,15.0,16.0,12.0,150,0.9,True,https://tiki.vn/blog/wp-content/uploads/2023/05/image6-1920x1440.jpg
+175,suon_ram,Sườn rim,Caramelised pork ribs,protein,260,17.0,12.0,16.0,120,0.9,True,https://cdn-www.vinid.net/59f42ec2-suon-rim-chua-ngot.jpg
+176,gio_heo_ham,Giò heo hầm,Braised pork knuckle,protein,281,20.0,3.0,21.0,150,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/canh_gio_heo_ham_cu_den_0_3d01458d09.jpg
+177,thit_heo_quay,Thịt heo quay,Crispy roast pork belly,protein,335,23.0,0.0,27.0,100,0.8,True,https://thesinkitchen.com/wp-content/uploads/2021/11/heo-quay-da-gion-3.jpg
+178,thit_heo_ap_chao,Thịt heo áp chảo,Pan-fried pork loin,protein,198,27.0,0.0,10.0,100,0.9,True,https://2.bp.blogspot.com/-Ro7s0XLB_Kg/UoMYsbZyYvI/AAAAAAAAACI/ua613hMV-wY/s1600/thit+heo+ap+chao+1.JPG
+179,long_heo_luoc,Lòng heo luộc,Boiled pork offal,protein,164,14.0,0.0,12.0,100,0.9,True,https://afamilycdn.com/150157425591193600/2022/3/21/3-1647856070169730699758.jpg
+180,bo_la_lot,Bò lá lốt,Beef wrapped in betel leaf,protein,231,16.0,8.0,15.0,100,0.8,True,https://bepmina.vn/wp-content/uploads/2021/10/cuon-bo-la-lot.jpeg
+181,bo_nuong,Bò nướng,Grilled beef,protein,212,22.0,4.0,12.0,100,0.9,True,https://media-cdn-v2.laodong.vn/storage/newsportal/2024/7/5/1362140/Bo-Nuong.jpg
+182,bo_luc_lac,Bò lúc lắc,Shaking beef,protein,186,18.0,6.0,10.0,150,0.8,True,https://jenhdao.com/wp-content/uploads/2022/11/IMG_9462-scaled.jpg
+183,bo_kho,Bò kho,Vietnamese beef stew,protein,119,9.0,5.0,7.0,350,1.0,True,https://images.squarespace-cdn.com/content/v1/52e887bee4b06b90fc8a7e3d/a70e742d-e8e2-42de-ad05-9cc1eadd9a04/Bo+Kho.jpg
+184,bo_nhung_dam,Bò nhúng dấm,Beef dipped in vinegar broth,protein,148,13.0,6.0,8.0,200,0.9,True,https://bepmina.vn/wp-content/uploads/2021/11/cach-nau-lau-bo-nhung-dam-1.jpeg
+185,bo_tai_chanh,Bò tái chanh,Rare beef salad with lime,protein,129,17.0,4.0,5.0,150,0.9,True,https://i.pinimg.com/originals/ee/d9/2f/eed92f22b997cd2d4bf585d92550bf72.jpg
+186,bit_tet,Bít tết,Beef steak with sides,protein,252,24.0,3.0,16.0,200,0.9,True,https://cookbeo.com/media/2021/08/bo-bit-tet/thumbnails/bo-bit-tet-5x7-1200.jpg
+187,bo_ne,Bò né,Sizzling beef with egg and pâté,protein,188,12.0,8.0,12.0,300,0.8,True,https://img.handmadev.com/photos/2025/11/sizzling-bulgogi-beef-bowl-with-fried-egg-and-scallions.jpg
+188,bo_xay_chin,Bò xay chín,Cooked ground beef,protein,239,26.0,0.0,15.0,100,0.9,True,https://bhd.1cdn.vn/2026/05/16/du-lich-4-.jpg
+189,de_xao_lan,Dê xào lăn,Stir-fried goat with curry,protein,169,18.0,4.0,9.0,150,0.9,True,https://product.hstatic.net/200000829665/product/de_xao_lan_huong_vi_mien_trung_d48a06c0182247098545cf185cd31ec1_master.jpg
+190,ga_kho_gung,Gà kho gừng,Ginger braised chicken,protein,191,18.0,5.0,11.0,150,1.0,True,https://cookbeo.com/media/2023/05/ga-kho-nghe/ga-kho-nghe.jpg
+191,ga_nuong,Gà nướng,Grilled chicken,protein,198,25.0,2.0,10.0,150,0.9,True,https://samnec.com.vn/uploads/tin-tuc/2022-10-01-14-27-45ga-nuong-muoi-ot.jpg
+192,ga_xao_xa_ot,Gà xào sả ớt,Lemongrass chili chicken,protein,191,19.0,4.0,11.0,150,0.9,True,https://cookbeo.com/media/2020/07/ga-xao-sa-ot/mon-ga-xao-sa-ot-3.jpg
+193,ga_chien_nuoc_mam,Gà chiên nước mắm,Fish sauce glazed fried chicken,protein,273,22.0,8.0,17.0,150,0.9,True,https://media.loveitopcdn.com/24349/ga-chien-nuoc-mam.jpg
+194,ga_quay,Gà quay,Roast chicken,protein,218,22.0,1.0,14.0,150,0.9,True,https://heoquaydachoa.com/wp-content/uploads/2022/12/Ga-Quay-Dac-Hoa-1200x900-1.jpg
+195,goi_ga,Gỏi gà,Chicken cabbage salad,dish,109,10.0,7.0,4.5,200,0.6,True,https://www.lorca.vn/wp-content/uploads/2025/03/1-61.jpg
+196,uc_ga_luoc,Ức gà luộc,Boiled chicken breast,protein,156,31.0,0.0,3.6,120,0.9,True,https://bepmina.vn/wp-content/uploads/2021/08/cach-luoc-uc-ga.jpeg
+197,dui_ga,Đùi gà,Cooked chicken thigh,protein,203,26.0,0.0,11.0,120,0.9,True,https://img.handmadev.com/photos/2026/01/dui-ga-chien.jpg
+198,vit_quay,Vịt quay,Roast duck,protein,273,19.0,2.0,21.0,120,0.9,True,https://nghikitchen.edu.vn/wp-content/uploads/2022/11/V-1.jpg
+199,chim_cut_quay,Chim cút quay,Roast quail,protein,228,20.0,1.0,16.0,80,0.9,True,https://haithuycatering.com/image/5c26eeb551046d774a12ec55/original.jpg
+200,trung_vit_lon,Trứng vịt lộn,Balut fertilised duck egg,protein,187,13.7,1.0,14.0,70,1.0,True,https://bepmina.vn/wp-content/uploads/2022/08/thuong-thuc-trung-vit-lon.jpeg
+201,trung_cut_luoc,Trứng cút luộc,Boiled quail eggs,protein,153,13.0,0.4,11.0,50,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_15_638330008093301376_luoc-trung-cut-bao-nhieu-phut.jpg
+202,trung_cuon,Trứng cuộn,Rolled omelette,protein,200,12.0,2.0,16.0,100,0.9,True,https://afamilycdn.com/150157425591193600/2021/2/17/yuan9d3e3394c22b089fa39bd8db24023ce9-1613570722559198699113.jpg
+203,trung_vit_muoi,Trứng vịt muối,Salted duck egg,protein,184,13.0,1.5,14.0,70,1.0,True,https://bizweb.dktcdn.net/100/435/899/products/san-pham-moi-5-1739943601633.jpg?v=1739943605730
+204,dau_hu_sot_ca,Đậu hũ sốt cà,Tofu in tomato sauce,protein,115,7.0,6.0,7.0,150,1.0,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/11/Dau-hu-sot-ca-chua-1.jpg
+205,dau_hu_nhoi_thit,Đậu hũ nhồi thịt,Tofu stuffed with minced pork,protein,154,12.0,4.0,10.0,150,1.0,True,https://vinairato.com/wp-content/uploads/2023/06/may-lam-dau-hu-nhoi-thit-2.jpg
+206,cha_ca,Chả cá,Fried fish cake,protein,128,14.0,8.0,4.5,80,0.9,True,https://static.vinwonders.com/production/cha-ca-nha-trang-banner-1.jpg
+207,cha_ca_la_vong,Chả cá Lã Vọng,Hanoi turmeric fish with dill,protein,179,15.0,5.0,11.0,150,0.9,True,https://delishglobe.com/wp-content/uploads/2024/11/Cha-Ca-La-Vong.png
+208,cha_trung_hap,Chả trứng hấp,Steamed pork and egg meatloaf,protein,146,10.0,4.0,10.0,100,0.9,True,https://bloganchoi.com/wp-content/uploads/2022/08/cha-trung-hap.jpg
+209,cha_que,Chả quế,Cinnamon pork roll,protein,215,16.0,4.0,15.0,60,1.0,True,http://hoclambanhngon.com/wp-content/uploads/2020/09/cha_que.jpg
+210,gio_thu,Giò thủ,Pork head cheese,protein,227,18.0,0.5,17.0,60,1.0,True,https://cookbeo.com/media/2022/02/gio-thu/gio-thu-4x5.jpg
+211,thit_dong,Thịt đông,Pork aspic,protein,123,12.0,3.0,7.0,100,1.0,True,https://www.lorca.vn/wp-content/uploads/2024/11/1-66.jpg
+212,lap_xuong,Lạp xưởng,Chinese sausage,protein,428,20.0,15.0,32.0,50,1.0,True,https://product.hstatic.net/200000272479/product/lap_xuong_tuoi-toi-3_849aff7534da4d39a62e21018aca2358_master.jpg
+213,xuc_xich,Xúc xích,Sausage,protein,302,12.0,5.0,26.0,60,1.0,True,https://phfood.vn/wp-content/uploads/2019/04/xuc-xich-an-lien-2.jpg
+214,ruoc_heo,Ruốc heo,Pork floss,protein,385,30.0,25.0,18.0,20,0.3,True,https://miraishouji.com/img_data/images/ruoc222564362178.jpg
+215,pate,Pa-tê,Pork liver pâté,protein,302,12.0,5.0,26.0,30,1.0,True,https://butlersgrove.co.uk/cdn/shop/files/PorkLiverPate.jpg?v=1764075279&width=1445
+216,kho_bo,Khô bò,Dried spiced beef jerky,protein,354,36.0,12.0,18.0,40,0.6,True,https://product.hstatic.net/200000912805/product/x-stc_ac3e7a1c9f764f358e10116e30661c94_master.jpg
+217,kho_ga,Khô gà,Dried shredded chicken with lime leaf,protein,326,38.0,12.0,14.0,40,0.5,True,https://bepmina.vn/wp-content/uploads/2022/09/kho-ga-la-chanh-1.jpeg
+218,pho_mai,Phô mai,Cheese,protein,348,22.0,2.0,28.0,20,1.0,True,https://chefdzung.com.vn/uploads/images/bai-viet/71266393-2454353044844960-8538313994249699328-o.jpg
+219,ca_nuong,Cá nướng,Grilled fish,protein,142,22.0,0.0,6.0,150,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_17_638384110937451531_ca-nuong-cuon-banh-trang.jpg
+220,ca_sot_ca,Cá sốt cà chua,Fish in tomato sauce,protein,138,15.0,6.0,6.0,150,1.0,True,https://cookbeo.com/media/2021/05/ca-nuc-sot-ca-chua/mon-ca-nuc-sot-ca-chua-2.jpg
+221,ca_hop_sot_ca,Cá hộp sốt cà,Canned fish in tomato sauce,protein,148,15.0,4.0,8.0,100,1.0,True,https://salt.tikicdn.com/cache/w1200/ts/product/57/13/b2/41314bb020f298d8e6d15d61c1563c41.png
+222,ca_loc_nuong_trui,Cá lóc nướng trui,Charcoal grilled snakehead fish,protein,128,23.0,0.0,4.0,150,0.9,True,https://file.hstatic.net/1000105320/file/image2_3e5a1688ed274a6a86ad2bb915c9f180.jpg
+223,ca_hoi_ap_chao,Cá hồi áp chảo,Pan-seared salmon,protein,196,22.0,0.0,12.0,120,0.9,True,http://file.hstatic.net/200000356095/article/ca_hoi_ap_chao__2__5b20201d39c34ca4bff11c94d316f162.jpg
+224,ca_ngu_hop,Cá ngừ hộp,Canned tuna in water,protein,113,26.0,0.0,1.0,100,0.9,True,https://vn-test-11.slatic.net/p/8cca87ea4a16fda1b204a7e1007bc10c.jpg
+225,ca_basa_phi_le,Cá basa phi lê,Cooked basa fillet,protein,108,18.0,0.0,4.0,150,0.9,True,https://happyfood.vn/wp-content/uploads/2023/07/Marinate-Pangasius-Fillet-Lime-Coriander-min-scaled.jpg
+226,tom_rim_thit,Tôm rim thịt,Caramelised shrimp and pork,protein,199,19.0,6.0,11.0,100,0.9,True,https://file.hstatic.net/200000721249/file/ho__thit_mem__tom_san__sot_dam_da__1__4d3ccd478ae84ac7b00c21eeb64509a6.jpg
+227,tom_chien_bot,Tôm chiên bột,Battered fried shrimp,protein,253,12.0,22.0,13.0,100,0.6,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/12/tom-tam-bot-chien-xu-cong-thuc-gion-rum-vang-deu-tai-nha.png
+228,tom_nuong,Tôm nướng,Grilled shrimp,protein,110,22.0,1.0,2.0,100,0.7,True,https://bepxua.vn/wp-content/uploads/2022/10/nuong.png
+229,tom_kho,Tôm khô,Dried shrimp,protein,235,52.0,0.0,3.0,20,0.5,True,https://product.hstatic.net/1000300766/product/tom-kho-phu-quoc-1_c4b2f5bac1f7461cbc0518d9df71d2cd_master.jpg
+230,muc_xao,Mực xào,Stir-fried squid,protein,142,16.0,6.0,6.0,150,0.8,True,https://tiki.vn/blog/wp-content/uploads/2023/10/cac-mon-muc-xao-thumb-scaled.jpg
+231,muc_nuong,Mực nướng,Grilled squid,protein,119,20.0,3.0,3.0,100,0.8,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/12/muc-nuong-sa-te-mon-ngon-cay-nong-hap-dan-kho-cuong.png
+232,muc_hap_gung,Mực hấp gừng,Ginger steamed squid,protein,87,17.0,2.0,1.2,150,0.8,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/muc_la_hap_gung_1_fcfdd16ded.png
+233,muc_kho_nuong,Mực khô nướng,Roasted dried squid,protein,279,60.0,3.0,3.0,30,0.4,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_7_15_638250435466807276_cach-nuong-muc-kho-bang-bep-ga-thumb.jpg
+234,ngheu_hap_sa,Nghêu hấp sả,Lemongrass steamed clams,protein,82,13.0,3.0,2.0,200,0.8,True,https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/05/09/1778294364895_cach-lam-ngheu-hap-sa-ngon-chuan-vi-nhu-ngoai-hang-406.png
+235,so_diep_nuong,Sò điệp nướng mỡ hành,Grilled scallops with scallion oil,protein,117,12.0,6.0,5.0,100,0.9,True,https://haisanmino.com/wp-content/uploads/2024/09/so-diep-nuong-mo-hanh1.jpg
+236,hau_nuong,Hàu nướng,Grilled oysters,protein,96,10.0,5.0,4.0,100,0.9,True,https://bepmina.vn/wp-content/uploads/2023/08/cach-lam-hau-nuong-mo-hanh-scaled.jpeg
+237,oc_luoc,Ốc luộc,Boiled snails,protein,90,16.0,3.0,1.5,100,0.8,True,https://statics.vinpearl.com/oc-luoc-ha-noi-12_1693248465.jpg
+238,oc_xao,Ốc xào,Stir-fried snails,protein,135,12.0,6.0,7.0,150,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_4_15_638487923765502878_oc-xao-la-lot.jpg
+239,cua_hap,Cua hấp,Steamed crab,protein,90,19.0,0.0,1.5,150,0.7,True,https://hungtruongsa.vn/wp-content/uploads/2024/06/cua-ca-mau-hap.jpg
+240,ech_xao_lan,Ếch xào lăn,Stir-fried frog with curry,protein,139,16.0,3.0,7.0,150,0.9,True,https://cdn-i.vtcnews.vn/resize/1200x900/upload/2025/12/31/ech-xao-lan-1-15110965.jpg
+241,rau_muong_luoc,Rau muống luộc,Boiled water spinach,vegetable,27,2.5,3.5,0.3,100,0.5,True,https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/3/9/cach-luoc-rau-muong-2278.png?width=0&s=Is32fiNy4GscArR11_foSg
+242,rau_cai_luoc,Rau cải luộc,Boiled mustard greens,vegetable,24,2.0,3.0,0.4,100,0.5,True,https://bepmina.vn/wp-content/uploads/2021/12/rau-cai-ngong-luoc.jpeg
+243,bap_cai,Bắp cải,"Cabbage, raw",vegetable,29,1.3,5.8,0.1,100,0.4,True,https://bepmina.vn/wp-content/uploads/2021/12/bap-cai-xao-ca-chua.jpeg
+244,bap_cai_xao,Bắp cải xào,Stir-fried cabbage,vegetable,54,1.8,5.0,3.0,100,0.5,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/cach_nau_bap_cai_xao_ngon_680a37b95b.jpg
+245,bong_cai_xanh_luoc,Bông cải xanh luộc,Boiled broccoli,vegetable,35,2.4,7.0,0.4,100,0.5,True,https://thucduongthienhuong.com/wp-content/uploads/2025/11/Bong-cai-xanh-luoc-1536x1024.jpg
+246,bong_cai_xao,Súp lơ xào,Stir-fried cauliflower,vegetable,61,2.5,6.0,3.0,100,0.5,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/sup_lo_xao_thit_6a0c99b3fc.jpg
+247,ca_rot,Cà rốt,"Carrot, raw",vegetable,41,0.9,9.6,0.2,80,0.6,True,https://doiduavang.vn/wp-content/uploads/2021/04/cu-ca-rot.jpg
+248,dau_que_xao,Đậu que xào,Stir-fried green beans,vegetable,72,2.2,8.0,3.5,100,0.6,True,https://product.hstatic.net/200000561069/product/rau-14_6f4b45f26b084a0fb2480f8ffe50acc7_master.jpg
+249,muop_xao,Mướp xào,Stir-fried loofah,vegetable,59,2.0,6.0,3.0,100,0.6,True,https://cookbeo.com/media/2023/06/muop-xao-thit-bo/thumbnails/muop-xao-thit-bo-5x7-1024.jpg
+250,bi_do_xao,Bí đỏ xào,Stir-fried pumpkin,vegetable,60,1.5,9.0,2.0,100,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_14_638408611940898946_bi-do-xao-toi.jpg
+251,bi_dao_luoc,Bí đao luộc,Boiled winter melon,vegetable,15,0.5,3.2,0.1,100,0.8,True,https://cdn.yeutre.vn/medias/uploads/145/145823-cah-luoc-bi-dao.jpg
+252,bau_xao,Bầu xào,Stir-fried bottle gourd,vegetable,49,1.5,5.0,2.5,100,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_26_638339100736523445_bau-xao-avt.jpg
+253,ca_tim_nuong_mo_hanh,Cà tím nướng mỡ hành,Grilled eggplant with scallion oil,vegetable,94,2.0,8.0,6.0,150,0.8,True,https://bepmina.vn/wp-content/uploads/2021/12/ca-tim-nuong-mo-hanh-scaled.jpeg
+254,nam_xao,Nấm xào,Stir-fried mushrooms,vegetable,68,3.0,5.0,4.0,100,0.6,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/nam_mo_xao_bo_chanh_6f0022b85c.jpg
+255,dua_chua,Dưa chua,Pickled mustard greens,vegetable,21,1.2,3.5,0.2,50,0.7,True,https://bizweb.dktcdn.net/100/435/899/products/san-pham-moi-7-1739947122454.jpg?v=1739947127167
+256,do_chua,Đồ chua,Pickled carrot and daikon,vegetable,39,0.6,9.0,0.1,50,0.8,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_21_638414645246503743_cach-lam-do-chua-an-lien-10.jpg
+257,kim_chi,Kim chi,Kimchi,vegetable,19,1.1,2.4,0.5,50,0.8,True,https://mycayseouly.vn/Images/image/mycay/Lau-Kim-Chi-Bo.jpg
+258,salad_dau_giam,Salad rau trộn dầu giấm,Mixed salad with vinaigrette,vegetable,56,1.2,6.0,3.0,150,0.3,True,https://3.bp.blogspot.com/-zwE8da98okg/UUfQmk9RQvI/AAAAAAAAL8s/qfuD5uNbdjg/s1600/IMG_9181.JPG
+259,salad_nga,Salad Nga,Russian potato salad,dish,186,3.0,12.0,14.0,150,0.9,True,https://tomimarkets.net/wp-content/uploads/2020/07/97993998_1116353245366474_1959506840853151744_o.jpg
+260,goi_du_du,Gỏi đu đủ,Green papaya salad,dish,82,4.0,12.0,2.0,150,0.6,True,https://donghaifoodsaigon.com/wp-content/uploads/2025/08/goi-du-du-xanh-tai-heo.png
+261,goi_ngo_sen,Gỏi ngó sen,Lotus stem salad with shrimp and pork,dish,100,7.0,10.0,3.5,150,0.6,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_23_638336964714581762_goi-ngo-sen-tai-heo.jpg
+262,goi_bo_bop_thau,Gỏi bò bóp thấu,Beef and cucumber salad,dish,122,10.0,8.0,5.5,200,0.7,True,https://icdn.one/upload/2021/02/24/20210224234029-4c234081.jpg
+263,com_gao_lut,Cơm gạo lứt,"Brown rice, cooked",staple,122,2.7,25.6,1.0,180,0.75,True,https://trunganrice.com/wp-content/uploads/2021/10/TA_SEO_BAI-8_03.jpg
+264,banh_pho,Bánh phở,"Plain flat rice noodles, cooked",staple,105,1.8,24.0,0.2,200,0.8,True,https://i.pinimg.com/originals/ec/dc/86/ecdc8684151b733c77111fc0abe65d6d.jpg
+265,mi_trung_luoc,Mì trứng luộc,"Egg noodles, cooked",staple,137,4.5,25.0,2.1,200,0.7,True,https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/4/27/trung-cut-lon-1814.jpg?width=0&s=26IGG9O8TnuK2nzhqb7rBA
+266,mien_luoc,Miến luộc,"Glass noodles, cooked",staple,80,0.1,20.0,0.0,200,0.7,True,https://img.handmadev.com/photos/2025/01/bi-quyet-luoc-ga-5-phut-mien-ga-tron-ngon-dinh-noc-tung-tran.jpg
+267,mi_y_luoc,Mì Ý luộc,"Spaghetti, cooked",staple,155,5.8,31.0,0.9,200,0.7,True,https://file.hstatic.net/200000318501/article/mi_y_chuan_nha_hang_9f5bc3494f4646d2887671152a592a4c.jpg
+268,banh_mi_sandwich,Bánh mì sandwich,Sliced sandwich bread,staple,261,9.0,49.0,3.2,60,0.25,True,https://allgoodrecipe.com/wp-content/uploads/2025/06/banh_mi_sandwich_recipe_guide_36j8d-scaled.jpg
+269,yen_mach_nau,Yến mạch nấu,"Oatmeal, cooked",staple,72,2.5,12.0,1.5,250,1.0,True,https://happyphone.vn/wp-content/uploads/2024/08/Loi-ich-cua-chao-yen-mach-doi-voi-suc-khoe.jpg
+270,ngu_coc_an_sang,Ngũ cốc ăn sáng,Breakfast cereal,staple,375,8.0,80.0,2.5,40,0.3,True,http://vegespring.vn/uploads/product/1673_1665476475.png
+271,khoai_tay_luoc,Khoai tây luộc,Boiled potato,staple,88,1.9,20.0,0.1,150,0.9,True,https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/185232/Originals/luoc-khoai-tay-bao-lau-thi-chin-5.jpg
+272,khoai_tay_nghien,Khoai tây nghiền,Mashed potato,staple,108,2.0,16.0,4.0,150,1.0,True,https://cdn.tgdd.vn/2020/07/CookProduct/easy-microwave-mashed-potatoes-3059678hero-01-520a91abceb44719ae5a24a179af8645-1200x676.jpg
+273,khoai_mon_luoc,Khoai môn luộc,Boiled taro,staple,112,1.5,26.0,0.2,100,0.9,True,https://img-global.cpcdn.com/recipes/fd0ef8b7f5e9efda/1200x630cq80/photo.jpg
+274,san_luoc,Sắn luộc,Boiled cassava,staple,160,1.4,38.0,0.3,150,0.9,True,https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/173793/Originals/cach-luoc-san-voi-nuoc-cot-dua-1(2).jpg
+275,khoai_lang_nuong,Khoai lang nướng,Baked sweet potato,staple,93,2.0,21.0,0.1,150,0.9,True,https://vuonnhatrinh.com/wp-content/uploads/2019/12/Khoai-lang-mat-Da-Lat-nuong.jpg
+276,khoai_lang_chien,Khoai lang chiên,Fried sweet potato,staple,256,2.0,35.0,12.0,100,0.5,True,https://bepmina.vn/wp-content/uploads/2023/03/khoai-lang-chien-vung.jpeg
+277,bap_nuong,Bắp nướng,Grilled corn,staple,136,3.5,26.0,2.0,150,0.9,True,https://statics.didau.com/image/2022/10/02/080c158acbf0469b82ff9a62f79c5f66.jpg
+278,bap_xao_bo,Bắp xào bơ,Buttered stir-fried corn,staple,158,4.0,22.0,6.0,100,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_4_15_638488087713969852_bap-xao-bo-0.jpg
+279,bap_rang_bo,Bắp rang bơ,Buttered popcorn,dish,458,10.0,55.0,22.0,30,0.1,True,https://dienmaybepviet.vn/upload/media/bap-my-rang-bo-1kg-1754451375-04c948.jpg
+280,khoai_tay_chien_lat,Snack khoai tây,Potato chips,dish,539,6.0,50.0,35.0,30,0.2,True,https://cooponline.vn/tin-tuc/wp-content/uploads/2025/11/kham-pha-chi-tiet-snack-khoai-tay-ostar-vi-tom-hum-chay-toi.jpg
+281,banh_phong_tom,Bánh phồng tôm,Fried prawn crackers,dish,478,6.0,55.0,26.0,20,0.15,True,https://afamilycdn.com/150157425591193600/2023/1/4/2-16727472014771319430505-1672840568129-16728405687391793425911.jpg
+282,banh_quy,Bánh quy,Biscuit,dish,477,6.0,66.0,21.0,30,0.5,True,https://pos.nvncdn.com/bfafb3-133431/ps/20240512_fCcNi4Ini9.jpeg
+283,keo_dua,Kẹo dừa,Coconut candy,dish,396,2.0,70.0,12.0,20,1.0,True,https://dacsanxudua.com/wp-content/uploads/2023/07/keo-dua-la-dua-scaled.jpg
+284,keo_lac,Kẹo lạc,Peanut brittle,dish,478,10.0,60.0,22.0,30,0.8,True,https://giadungducsaigon.vn/wp-content/uploads/2022/12/keo-lac-khong-mach-nha.jpg
+285,mut_dua,Mứt dừa,Candied coconut strips,dish,448,2.0,65.0,20.0,30,0.5,True,https://www.lorca.vn/wp-content/uploads/2023/01/UTB8uYABjD_IXKJkSalUq6yBzVXaG-scaled.jpg
+286,mut_tet,Mứt Tết,Candied fruit mix,dish,324,0.5,80.0,0.2,30,0.8,True,https://images2.thanhnien.vn/528068263637045248/2024/1/12/324f339db940121e4b51-1705037826582324518923.jpg
+287,banh_dau_xanh,Bánh đậu xanh,Mung bean cake,dish,397,10.0,60.0,13.0,30,0.8,True,https://product.hstatic.net/200000686803/product/banh-dau-xanh8_4abaadae2c144ad2b34c32ad1b437448_master.jpg
+288,banh_com,Bánh cốm,Young green rice cake,dish,334,5.0,65.0,6.0,30,0.8,True,https://atuankhang.vn/vnt_upload/File/Image/banh_com_3.jpg
+289,banh_flan,Bánh flan,Caramel custard,dish,133,4.0,19.0,4.5,100,1.0,True,https://i.pinimg.com/originals/f1/df/21/f1df219c0a7c1c2e73347ec4feca05ad.webp
+290,rau_cau,Rau câu,Agar jelly,dish,49,0.3,12.0,0.0,100,1.0,True,https://cdn.tgdd.vn/2021/04/CookProduct/raucau1200(1)-1200x676.jpg
+291,banh_bong_lan,Bánh bông lan,Sponge cake,dish,296,6.0,50.0,8.0,50,0.3,True,https://images.squarespace-cdn.com/content/v1/52d3fafee4b03c7eaedee15f/1594157539124-GR3RSK4MTUGKINYHB7X9/bam+bong+lan-3-watermark.jpg
+292,banh_kem,Bánh kem,Cream cake,dish,351,4.0,50.0,15.0,100,0.5,True,https://img6.thuthuatphanmem.vn/uploads/2022/04/17/banh-kem-dau-han-quoc_024710118.jpg
+293,donut,Bánh donut,Donut,dish,400,5.0,50.0,20.0,70,0.4,True,https://img.meta.com.vn/Data/image/2021/12/17/cach-lam-banh-donut-3.1.jpg
+294,kem,Kem,Ice cream,dish,209,3.5,24.0,11.0,100,0.6,True,https://www.lorca.vn/wp-content/uploads/2022/05/chocolate-vanilla-ice-cream-bowl-dessert-close-up-scaled.jpg
+295,sua_chua,Sữa chua có đường,Sweetened yogurt,dish,85,3.5,14.0,1.7,100,1.05,True,https://khonguyenlieu.com/wp-content/uploads/2023/11/Sua-Chua-Vinamilk-Co-Duong.webp
+296,sua_chua_khong_duong,Sữa chua không đường,Plain yogurt,dish,63,3.5,4.7,3.3,100,1.05,True,https://product.hstatic.net/200000559893/product/sua_chua_vinamilk_khong_duong-2_dddda110b0f84423a5b066390d1eb75b.png
+297,sua_chua_nep_cam,Sữa chua nếp cẩm,Yogurt with purple sticky rice,dish,127,4.0,22.0,2.5,150,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_9_27_638314292274052217_cach-lam-sua-chua-nep-cam-thumb.jpg
+298,che_dau_xanh,Chè đậu xanh,Sweet mung bean pudding,dish,94,2.0,18.0,1.5,250,1.0,True,https://ducankitchen.com/wp-content/uploads/2020/04/IMG_7435-scaled.jpg
+299,che_dau_den,Chè đậu đen,Sweet black bean soup,dish,101,3.0,20.0,1.0,250,1.0,True,https://bepmina.vn/wp-content/uploads/2023/03/cach-nau-che-dau-den.jpeg
+300,che_chuoi,Chè chuối,Banana in coconut milk dessert,dish,125,1.5,22.0,3.5,250,1.0,True,https://www.lorca.vn/wp-content/uploads/2024/05/445404234_7482060251910767_7956956980866651848_n.jpg
+301,che_thai,Chè Thái,Thai-style fruit dessert with coconut milk,dish,113,1.5,20.0,3.0,300,1.0,True,https://www.cooking-therapy.com/wp-content/uploads/2023/07/Che-Thai-15.jpg
+302,che_khuc_bach,Chè khúc bạch,Panna cotta jelly dessert with fruit,dish,92,2.0,17.0,1.8,200,1.0,True,https://tiki.vn/blog/wp-content/uploads/2023/07/thumb-9-1920x1281.jpg
+303,che_ba_mau,Chè ba màu,Three-colour dessert,dish,135,2.0,25.0,3.0,300,1.0,True,https://jenhdao.com/wp-content/uploads/2022/08/IMG_6546-scaled.jpg
+304,che_suong_sa_hat_luu,Chè sương sa hạt lựu,Grass jelly and water chestnut dessert,dish,71,0.5,15.0,1.0,300,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_24_638337169182122520_che-suong-sa-hat-luu-1.jpg
+305,che_buoi,Chè bưởi,Pomelo dessert,dish,103,1.0,18.0,3.0,250,1.0,True,https://static-images.vnncdn.net/files/publish/2023/5/15/nau-che-buoi-voi-cui-buoi-say-kho-ngon-kho-cuong-448.jpg
+306,che_hat_sen_long_nhan,Chè hạt sen long nhãn,Lotus seed and longan dessert,dish,93,2.0,20.0,0.5,250,1.0,True,https://bepmina.vn/wp-content/uploads/2021/08/che-hat-sen-long-nhankho-2048x1449.jpeg
+307,che_bap,Chè bắp,Sweet corn pudding,dish,114,2.0,22.0,2.0,250,1.0,True,https://www.lorca.vn/wp-content/uploads/2024/03/382819103_2586349198184498_509949577527466979_n.jpg
+308,tau_hu_nuoc_duong,Tàu hũ nước đường,Soft tofu in ginger syrup,dish,78,3.0,12.0,2.0,250,1.0,True,https://www.lorca.vn/wp-content/uploads/2023/05/thanh-pham-6.jpg
+309,dau_phong_rang,Đậu phộng rang,Roasted peanuts,protein,609,26.0,16.0,49.0,30,0.6,True,https://langchaixua.com/wp-content/uploads/2025/04/dau-phong-rang-bo-toi-ot.png
+310,hat_dieu,Hạt điều,Cashews,protein,588,18.0,30.0,44.0,30,0.6,True,https://saikofoods.vn/upload/files/sanpham/mat_ong.jpg
+311,hat_huong_duong,Hạt hướng dương,Sunflower seeds,protein,623,21.0,20.0,51.0,30,0.5,True,https://dolambanhdanang.com/wp-content/uploads/2020/03/hat-huong-duong-tach-vo.jpg
+312,hat_bi,Hạt bí,Pumpkin seeds,protein,559,30.0,11.0,49.0,30,0.5,True,https://tanvietfood.com/wp-content/uploads/2020/05/z5487556751891_19fd13ccfd98c0023e9a5819c5226cff.jpg
+313,hanh_nhan,Hạnh nhân,Almonds,protein,622,21.0,22.0,50.0,30,0.6,True,https://khosimypham.com/wp-content/uploads/22548-clean-z4841366046209-483e846a2ce495240f8c0bbaa25d983d.jpg
+314,oc_cho,Óc chó,Walnuts,protein,701,15.0,14.0,65.0,30,0.5,True,https://hatdieu.org/storage/images/x2UBK3fiRzRTFYTOs25xXKIzvOcXGkjxNal9m748.jpeg
+315,sau_rieng,Sầu riêng,Durian,fruit,159,1.5,27.0,5.0,100,0.9,True,https://static-images.vnncdn.net/files/publish/2023/3/20/musang-king-5-1344.jpg
+316,mang_cut,Măng cụt,Mangosteen,fruit,79,0.4,18.0,0.6,100,0.9,True,https://tiki.vn/blog/wp-content/uploads/2023/09/cach-bao-quan-mang-cut-thumb.jpg
+317,nhan,Nhãn,Longan,fruit,66,1.3,15.0,0.1,100,0.9,True,https://images2.thanhnien.vn/528068263637045248/2023/8/17/z4611477074946f88379fa8d4149586824f5594aaac8d6-16922636800041612528402.jpg
+318,vai,Vải,Lychee,fruit,73,0.8,16.5,0.4,100,0.9,True,https://vaithungiasi.vn/upload/baiviet/mua-vai-thun-cotton-4-chieu-gia-si-3643.jpg
+319,chom_chom,Chôm chôm,Rambutan,fruit,85,0.7,20.0,0.2,100,0.9,True,https://www.studytienganh.vn/upload/2021/06/105148.jpg
+320,mit,Mít,Jackfruit,fruit,104,1.7,23.0,0.6,100,0.9,True,https://salt.tikicdn.com/cache/w1200/ts/product/e2/ec/94/92824fb46f18feeb365289a783326fba.jpg
+321,bo,Bơ,Avocado,fruit,160,2.0,8.5,14.7,150,0.95,True,https://static.vecteezy.com/system/resources/previews/023/590/647/large_2x/generative-ai-macro-fresh-juicy-half-and-whole-of-green-avocado-fruit-background-as-pattern-closeup-with-drops-of-water-free-photo.jpg
+322,dua,Dứa,Pineapple,fruit,55,0.5,13.0,0.1,150,0.95,True,https://cdn.hellobacsi.com/wp-content/uploads/2017/08/1946119-scaled.jpg?w=2048&q=100
+323,buoi,Bưởi,Pomelo,fruit,43,0.8,9.6,0.1,150,0.9,True,https://cdn.tuoitre.vn/2022/11/27/buoi-da-xanh-1669531580433688398913.jpg
+324,quyt,Quýt,Mandarin,fruit,59,0.8,13.3,0.3,100,0.95,True,https://cafefcdn.com/203337114487263232/2022/12/11/photo-6-16707447395251846915686.png
+325,dau_tay,Dâu tây,Strawberry,fruit,36,0.7,7.7,0.3,100,0.6,True,https://dautaydalat.vn/wp-content/uploads/2020/02/dau-tay-nhat-da-lat.jpg
+326,nho,Nho,Grapes,fruit,77,0.7,18.0,0.2,100,0.7,True,https://get.pxhere.com/photo/nature-branch-blossom-plant-grape-vine-wine-vintage-fruit-berry-leaf-flower-food-green-produce-autumn-botany-flora-grapevine-shrub-grapes-red-grapes-macro-photography-winegrowing-blue-grapes-flowering-plant-vitis-red-grape-varieties-land-plant-grapevine-family-495429.jpg
+327,le,Lê,Pear,fruit,63,0.4,15.0,0.1,180,0.8,True,https://www.rootsplants.co.uk/cdn/shop/files/AdobeStock_645502223.jpg?v=1726233441
+328,kiwi,Kiwi,Kiwi,fruit,69,1.1,15.0,0.5,75,0.95,True,https://static.vecteezy.com/system/resources/previews/027/548/030/large_2x/kiwi-fruit-close-up-as-a-background-top-view-ai-generative-photo.jpg
+329,man,Mận,Plum,fruit,51,0.7,11.4,0.3,100,0.9,True,https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2025/7/4/man-hau-sapa-1751618997009696916428-1751639202373-17516392026221170330345.jpg
+330,dao,Đào,Peach,fruit,44,0.9,9.5,0.3,150,0.9,True,https://thuthuatnhanh.com/wp-content/uploads/2022/06/Anh-cay-Dao.jpg
+331,cherry,Cherry,Cherry,fruit,70,1.0,16.0,0.2,100,0.7,True,https://i.pinimg.com/originals/9d/6b/e4/9d6be4ad8568946c56106c88fcd712f4.jpg?nii=t
+332,sapoche,Sa-pô-chê,Sapodilla,fruit,91,0.4,20.0,1.1,100,0.9,True,https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/5/21/1-sa-po-che-1779345943716348286169-121-0-761-1024-crop-1779345956571490219508.png
+333,khe,Khế,Starfruit,fruit,34,1.0,6.7,0.3,100,0.8,True,https://images2.thanhnien.vn/528068263637045248/2024/3/13/pexels-md-aslam-hossain-16111645-17103245551671263169625.jpg
+334,na,Na,Sugar apple,fruit,105,2.1,23.6,0.3,100,0.9,True,https://wallpapers.com/images/hd/annona-squamosa-known-as-sugar-apple-e6hnrsnhhwum8h3a.jpg
+335,mang_cau_xiem,Mãng cầu xiêm,Soursop,fruit,74,1.0,16.8,0.3,100,0.9,True,https://sieuthinhanong.com.vn/wp-content/uploads/2022/02/mang-cau-xiem.png
+336,dua_luoi,Dưa lưới,Cantaloupe,fruit,38,0.8,8.2,0.2,150,0.95,True,https://images2.thanhnien.vn/Uploaded/trangtt/2023_01_17/a1-2149.jpg
+337,xoai_say,Xoài sấy,Dried mango,fruit,331,2.5,78.0,1.0,30,0.5,True,https://fonut.vn/wp-content/uploads/2024/06/300g-4-2048x2048.jpg
+338,chuoi_chien,Chuối chiên,Fried banana,fruit,268,2.0,38.0,12.0,80,0.6,True,https://www.lorca.vn/wp-content/uploads/2023/11/1-19.jpg
+339,chuoi_nuong,Chuối nướng,Grilled banana with coconut milk,fruit,161,1.5,32.0,3.0,100,0.9,True,https://static-images.vnncdn.net/files/publish/2023/6/1/w-chuoi-nuong-13-1-1545.jpg
+340,tra_da,Trà đá,"Iced tea, unsweetened",drink,1,0.0,0.3,0.0,250,1.0,True,https://images2.thanhnien.vn/528068263637045248/2025/9/7/tra-da-1757260182143443679510.png
+341,tra_chanh,Trà chanh,Iced lemon tea,drink,36,0.1,9.0,0.0,300,1.0,True,https://www.vietnam-travelonline.com/wp-content/uploads/2023/11/hoc-pha-che-tra-chanh-1.jpg
+342,tra_dao,Trà đào,Peach tea,drink,41,0.2,10.0,0.0,400,1.0,True,https://www.tuctactea.com.vn/wp-content/uploads/2024/06/tra-dao-copy.jpg
+343,tra_vai,Trà vải,Lychee tea,drink,41,0.2,10.0,0.0,400,1.0,True,https://ilota.vn/wp-content/uploads/2026/04/56.jpg
+344,tra_tac,Trà tắc,Kumquat tea,drink,36,0.1,9.0,0.0,400,1.0,True,http://file.hstatic.net/1000339999/article/untitled-1-01_7e2082f2603d47dab9cb7e18455a5c88.jpg
+345,tra_xanh_khong_do,Trà xanh không độ,Bottled sweetened green tea,drink,30,0.0,7.5,0.0,455,1.0,True,https://cdn.hstatic.net/products/200001149339/thi_t_k__ch_a_c__t_n__67__60c15b001746450587a3bdd04321f555.png
+346,tra_sua_tran_chau,Trà sữa trân châu,Bubble milk tea,drink,91,0.9,17.0,2.2,500,1.0,True,https://i.pinimg.com/originals/0b/ce/1e/0bce1e592b464e89ca8ee64336f921b7.jpg
+347,sua_tuoi_khong_duong,Sữa tươi không đường,"Fresh milk, unsweetened",drink,62,3.2,4.8,3.3,250,1.03,True,https://cdn.lottemart.vn/media/description/product/cache/8934673576345-DT-1.jpg.webp
+348,sua_tuoi_co_duong,Sữa tươi có đường,Sweetened milk,drink,78,3.0,11.0,2.5,180,1.03,True,https://product.hstatic.net/200000814381/product/tiet-trung-vinamilk-100-organic-180ml_ea024c338d3641a79ba904fb4e6e57f3_b482552525c448229dc5e835743e0d85_1024x1024.png
+349,sua_dau_nanh,Sữa đậu nành,Soy milk,drink,45,3.3,4.0,1.8,250,1.0,True,https://fami-api.vinasoy.com/uploads/BIEN_TAU_CAFE_SUA_DUA_3094b88898.jpg
+350,sua_chua_uong,Sữa chua uống,Drinking yogurt,drink,70,1.2,14.0,1.0,180,1.0,True,https://cdn.lottemart.vn/media/description/product/cache/8934673434508-DT-1.jpg.webp
+351,milo,Sữa Milo,Chocolate malt milk,drink,81,2.8,13.0,2.0,250,1.0,True,https://cdn.lottemart.vn/media/description/product/cache/8934804034058-DT-2.jpg.webp
+352,ca_cao_nong,Ca cao nóng,Hot cocoa,drink,87,3.0,12.0,3.0,250,1.0,True,https://www.thaiyduonggroup.com/wp-content/uploads/2026/02/ca-cao-nong.webp
+353,sinh_to_bo,Sinh tố bơ,Avocado smoothie,drink,125,1.5,15.0,6.5,300,1.0,True,"https://res.cloudinary.com/dsqh4hl2h/image/upload/f_webp,q_auto/v1673290274/reviet/library/12-cach-lam-sinh-to-bo-bo-duong-ngay-tai-nha-1.jpg"
+354,sinh_to_xoai,Sinh tố xoài,Mango smoothie,drink,76,0.8,17.0,0.5,300,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_8_12_638274776151301961_cach-lam-sinh-to-xoai.jpg
+355,sinh_to_dau,Sinh tố dâu,Strawberry smoothie,drink,75,1.0,16.0,0.8,300,1.0,True,https://cdn.hstatic.net/products/200000585467/sinh_t__d_u_142d7dc2c09f4a27b0e667fb6075d96e.png
+356,sinh_to_chuoi,Sinh tố chuối,Banana smoothie,drink,87,1.5,19.0,0.8,300,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_16_638330699148920568_sinh-to-chuoi-thum.jpg
+357,nuoc_ep_dua_hau,Nước ép dưa hấu,Watermelon juice,drink,31,0.5,7.0,0.1,300,1.0,True,https://primer.vn/wp-content/uploads/2023/10/nuoc-ep-dua-hau-co-tac-dung-gi-2.webp
+358,nuoc_ep_tao,Nước ép táo,Apple juice,drink,45,0.1,11.0,0.1,250,1.0,True,https://tandoorvietnam.com/wp-content/uploads/2020/06/Apple-juice1.jpg
+359,nuoc_ep_ca_rot,Nước ép cà rốt,Carrot juice,drink,41,0.9,9.0,0.2,250,1.0,True,https://tandoorvietnam.com/wp-content/uploads/2020/06/Carrot-juice-scaled.jpg
+360,nuoc_ep_dua,Nước ép dứa,Pineapple juice,drink,54,0.4,13.0,0.1,250,1.0,True,https://product.hstatic.net/200000325223/product/dovico-_dan_trang__23__fb75efd3b1d64eabb59dc7f70e963f0c_master.jpeg
+361,nuoc_dua,Nước dừa,Coconut water,drink,19,0.7,3.7,0.2,330,1.0,True,https://www.lorca.vn/wp-content/uploads/2025/05/1-13.jpg
+362,nuoc_chanh,Nước chanh,Sweetened lime juice,drink,41,0.1,10.0,0.0,250,1.0,True,https://icdn.24h.com.vn/upload/2-2024/images/2024-04-04/6-loi-ich-suc-khoe-cua-viec-uong-nuoc-chanh-vao-mua-he-a-1712201646-940-width1200height2023.png
+363,nuoc_sam,Nước sâm,Herbal cooling drink,drink,25,0.2,6.0,0.0,300,1.0,True,https://phucthinhfood.com/uploads/plugin/product_items/360/krs-5484.jpg
+364,nuoc_rau_ma,Nước rau má,Pennywort juice,drink,29,0.3,7.0,0.0,300,1.0,True,https://product.hstatic.net/200000594657/product/nuoc_rau_ma__b7952a8c26e34f369bd7bf4632682265_master.jpeg
+365,nuoc_me,Nước me,Tamarind drink,drink,45,0.3,11.0,0.0,250,1.0,True,https://hongphatfood.com/wp-content/uploads/2024/11/nuoc-me-ep-anuta-330ml1-1024x1024.jpg
+366,nuoc_tang_luc,Nước tăng lực,Energy drink,drink,44,0.0,11.0,0.0,250,1.0,True,https://cdn.lottemart.vn/media/description/product/cache/18935112200002-DT-1.jpg.webp
+367,nuoc_khoang_co_ga,Nước khoáng có ga,Sparkling water,drink,0,0.0,0.0,0.0,330,1.0,True,https://storage.googleapis.com/sc_pcm_product/prod/2025/2/19/618912-8934840000185.webp
+368,ca_phe_muoi,Cà phê muối,Salted cream coffee,drink,80,1.8,11.0,3.2,250,1.0,True,https://tamlong.com.vn/wp-content/uploads/ca-phe-kem-muoi.jpg
+369,ca_phe_trung,Cà phê trứng,Egg coffee,drink,139,3.0,16.0,7.0,120,1.0,True,https://savourthepho.com/wp-content/uploads/2024/02/Vietnamese-egg-coffee-1-1152x1536.jpg
+370,ca_phe_cot_dua,Cà phê cốt dừa,Coconut coffee,drink,108,1.5,13.0,5.5,250,1.0,True,https://static.vinwonders.com/production/ca-phe-cot-dua-hai-phong-banner.jpeg
+371,bac_xiu,Bạc xỉu,White coffee with condensed milk,drink,75,2.0,11.0,2.5,250,1.0,True,https://cdn.tgdd.vn/2021/03/CookProduct/Bac-xiu-la-gi-nguon-goc-va-cach-lam-bac-xiu-thom-ngon-don-gian-tai-nha-0-1200x676.jpg
+372,ca_phe_latte,Cà phê latte,Latte,drink,50,3.0,5.0,2.0,300,1.0,True,https://xliiicoffee.com/wp-content/uploads/2024/10/202410310822-lattexl-scaled.webp
+373,cappuccino,Cappuccino,Cappuccino,drink,42,2.5,4.5,1.5,250,1.0,True,https://magiadosaromas.com.br/wp-content/uploads/2023/07/cappuccino-caramelo.jpg.webp
+374,bia_hoi,Bia hơi,Fresh draft beer,drink,38,0.3,3,0.0,500,1.0,True,https://media.vneconomy.vn/images/upload/2024/05/06/1-27.jpg
+375,ruou_vang,Rượu vang,Wine,drink,83,0.1,2.6,0.0,150,1.0,True,https://sanhruou.com/media/27535/catalog/vang-1865-cabernet-sauvignon-goat-edition.jpg
+376,ruou_manh,Rượu mạnh,Spirits,drink,231,0.0,0.0,0.0,40,0.95,True,https://ruoutot.net/s/tin-tuc/ruou-manh-va-ruou-mui-co-phai-la-mot.webp
+377,bun_ca_ri,Bún cà ri,Curry noodle soup,dish,108,5.0,12.0,4.5,500,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/cach_nau_bun_ca_ri_ga_152bdb4cb2.jpg
+378,bun_mang_vit,Bún măng vịt,Duck and bamboo shoot noodle soup,dish,74,5.0,9.0,2.0,500,1.0,True,https://cookbeo.com/media/2020/11/vit-nau-mang/vit-nau-mang-1920x1080.jpg
+379,bun_suon,Bún sườn,Pork rib noodle soup,dish,85,5.0,10.0,2.8,500,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_23_638336205562952283_bun-suon-chua-1.jpg
+380,bun_hen,Bún hến,Baby clam noodles,dish,90,5.0,12.0,2.5,400,0.9,True,https://cdn.tgdd.vn/2020/07/CookRecipe/Avatar/bun-hen-thumbnail.jpg
+381,bun_xao_bo,Bún xào bò,Stir-fried vermicelli with beef,dish,168,7.0,25.0,4.5,250,0.7,True,https://afamilycdn.com/150157425591193600/2022/12/18/8-16712010080181921753087-1671350791869-1671350792021321693601.jpg
+382,banh_canh_ca_loc,Bánh canh cá lóc,Snakehead fish thick noodle soup,dish,92,6.0,13.0,1.8,450,1.0,True,https://img-global.cpcdn.com/recipes/74f6ac760b6252e7/1502x1064cq70/banh-canh-ca-loc-recipe-main-photo.jpg
+383,banh_canh_gio_heo,Bánh canh giò heo,Pork knuckle thick noodle soup,dish,102,6.0,14.0,2.5,500,1.0,True,http://2.bp.blogspot.com/-1V1NXoHAl9E/UgmEgG4MTAI/AAAAAAAACWM/4lhor_hXMnk/s1600/DSC09458.JPG
+384,pho_bo_vien,Phở bò viên,Pho with beef balls,dish,74,5.0,9.0,2.0,550,1.0,True,https://1.bp.blogspot.com/-FWHbZm8bpFg/Xh92TGOaBgI/AAAAAAAAGWE/ZuYLvo_n1BM3JXHHI7Rw14naCBmNENemQCEwYBhgL/s1600/20200115_172805.jpg
+385,hu_tieu_sa_te,Hủ tiếu sa tế,Spicy satay noodle soup,dish,95,5.5,12.0,2.8,500,1.0,True,https://dacsanmytho.com/thumbs/1600x1200x2/upload/news/29401404431979111371472653407572940765768779n-9852.jpg
+386,mi_cay,Mì cay,Korean-style spicy seafood noodle soup,dish,85,4.0,11.0,2.8,500,1.0,True,https://mrpokki.com/uploads/source/mon-alacarte/my-cay-bo-mem-ship-mon-tan-noi.jpg
+387,mi_tron_thit,Mì trộn thịt,Dry mixed noodles with minced pork,dish,169,6.0,26.0,4.5,300,0.8,True,https://www.chartmoclen.com/images/chart/mi-tron-sot-thit-bam-5f044f82-19f5-41c1-bb60-b9db73ae3150.jpg
+388,mi_xao_bo,Mì xào bò,Stir-fried noodles with beef,dish,172,7.0,26.0,4.5,300,0.8,True,https://delightfulplate.com/wp-content/uploads/2021/11/Beef-Noodle-Stir-fry-Mi-Xao-BoBeef-Lo-Mein-1365x2048.jpg
+389,mi_xao_hai_san,Mì xào hải sản,Stir-fried noodles with seafood,dish,160,8.0,22.0,4.5,300,0.8,True,https://thuvienamthuc.vn/upload/images/2018/10/05/mi-xao-hai-san.jpg
+390,mi_sui_cao,Mì sủi cảo,Dumpling noodle soup,dish,105,5.5,14.0,3.0,450,1.0,True,https://product.hstatic.net/200000343143/product/1_1b1ea5eebc50476ea37e42891afe75d6.jpg
+391,hoanh_thanh_chien,Hoành thánh chiên,Fried wontons,dish,295,8.0,32.0,15.0,80,0.4,True,https://vinairato.com/wp-content/uploads/2021/10/mach-ban-cach-lam-hoanh-thanh-chien-4.jpg
+392,sui_cao,Sủi cảo,Boiled pork dumplings,dish,186,8.0,25.0,6.0,120,0.9,True,https://bepmina.vn/wp-content/uploads/2022/10/nuoc-cham-sui-cao-1536x1536.jpeg
+393,xiu_mai,Xíu mại,Steamed pork dumplings,dish,178,10.0,12.0,10.0,100,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/ha_cao_xiu_mai_1_7f4f0136f1.png
+394,ha_cao,Hà cảo,Shrimp dumplings,dish,152,7.0,22.0,4.0,100,0.8,True,https://images2.thanhnien.vn/528068263637045248/2024/1/2/7e5568a7fdfe56a00fef-1704195453781331964910.jpg
+395,nem_lui,Nem lụi,Lemongrass pork skewers,dish,209,15.0,8.0,13.0,100,0.9,True,https://afamilycdn.com/150157425591193600/2021/4/22/nem-lui-noi-chien-khong-dau-5-1619080898945153797081.jpg
+396,chao_tom,Chạo tôm,Shrimp paste on sugarcane,dish,188,15.0,14.0,8.0,100,0.9,True,https://tvpfood.com/wp-content/uploads/2024/11/2_8f696fb501044fcd865f3c6cc6cfa0d81.jpg
+397,pho_chay,Phở chay,Vegetarian pho,dish,55,2.0,10.0,0.8,500,1.0,True,https://www.lorca.vn/wp-content/uploads/2023/08/7-13.jpg
+398,cha_gio_chay,Chả giò chay,Vegetarian fried spring rolls,dish,249,5.0,28.0,13.0,100,0.5,True,https://www.cindylamcuisine.com/wp-content/uploads/2024/08/vegetarian-egg-rolls-cha-gio-chay-scaled.jpg
+399,cha_chay,Chả chay,Vegetarian roll,protein,181,15.0,10.0,9.0,60,1.0,True,https://ocopdongthap.vn/assets/file_hinhanh_sanpham/1781754800_87786cb9c2acfc302b50.png
+400,banh_mi_cha_lua,Bánh mì chả lụa,Baguette with pork roll,dish,251,10.0,36.0,7.5,200,0.4,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/banh_mi_cha_lua_4e1de5175d.png
+401,banh_mi_cha_ca,Bánh mì chả cá,Baguette with fish cake,dish,226,10.0,33.0,6.0,200,0.4,True,https://statics.vinpearl.com/banh-mi-cha-ca-nha-trang-0_1687277813.jpg
+402,banh_mi_heo_quay,Bánh mì heo quay,Baguette with roast pork,dish,266,12.0,32.0,10.0,200,0.4,True,https://133748497.cdn6.editmysite.com/uploads/1/3/3/7/133748497/K5CTX4YXV6Z2GUGEAVWSESAP.jpeg
+403,banh_mi_ga_xe,Bánh mì gà xé,Baguette with shredded chicken,dish,230,13.0,32.0,5.5,200,0.4,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/banh_mi_ga_xe_2b55e9c8e4.png
+404,banh_mi_chay,Bánh mì chay,Vegetarian baguette,dish,200,7.0,35.0,3.5,180,0.4,True,https://bizweb.dktcdn.net/100/524/612/articles/1-30e18f25-2807-4190-8c95-d538cb458c1d.jpg?v=1750666644760
+405,banh_mi_que,Bánh mì que,Breadstick with pâté and chili,dish,277,8.0,50.0,5.0,60,0.4,True,https://static.vinwonders.com/production/banh-mi-que-hai-phong-o-ha-noi-4-1536x1329.jpg
+406,banh_mi_cha_bong,Bánh mì chà bông,Baguette with pork floss and mayo,dish,299,10.0,40.0,11.0,150,0.4,True,https://chonchon.vn/wp-content/uploads/2020/04/dsc01141-scaled.jpg
+407,banh_mi_bo_toi,Bánh mì bơ tỏi,Garlic bread,dish,347,8.0,45.0,15.0,60,0.3,True,https://www.lorca.vn/wp-content/uploads/2022/05/homemade-tasty-bread-with-garlic-cheese-herbs-kitchen-table-scaled.jpg
+408,banh_mi_nguyen_cam,Bánh mì nguyên cám,Whole wheat bread,staple,251,10.0,45.0,3.5,60,0.25,True,https://bizweb.dktcdn.net/100/495/560/files/z4792150357184-eea7f0022c6695199ac290f8f9ce59b7-35cc42b4-e407-4572-87ff-b10f72c3a572.jpg?v=1697539187298
+409,banh_mi_ngot,Bánh mì ngọt,Sweet bun,dish,295,8.0,50.0,7.0,80,0.3,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/banh_mi_ngot_cover_c6cc3f5d8e.png
+410,banh_sung_bo,Bánh sừng bò,Croissant,dish,405,8.0,46.0,21.0,60,0.3,True,http://enjoycoffee.vn/wp-content/uploads/2024/07/z5645934877825_f52f2821df449dfbb2bef61d5eeccc9d-scaled.jpg
+411,bagel,Bánh bagel,Bagel,staple,249,10.0,49.0,1.5,100,0.4,True,https://file.hstatic.net/200000903595/article/dscf1222_8d5708451a4d4c18a6252c0bb8a2d941.jpg
+412,banh_pancake,Bánh pancake,Pancake,dish,226,6.0,28.0,10.0,120,0.5,True,https://www.lorca.vn/wp-content/uploads/2022/09/homemade-pancakes-3058757-hero-01-0ddd32c330214299bd0300f3b1d7bae4-scaled.jpg
+413,banh_waffle,Bánh waffle,Waffle,dish,290,8.0,33.0,14.0,80,0.4,True,https://cosmic.vn/wp-content/uploads/2020/11/banh-waffle-la-mon-an-co-nguon-goc-tu-bi.jpg
+414,banh_crepe,Bánh crepe,Crepe,dish,196,6.0,25.0,8.0,100,0.5,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_12_638406738030176474_cach-lam-banh-crepe-khong-nhan-va-co-nhan-thom-ngon-don-tai-nha-khong-the-cuong-lai.jpg
+415,com_chien_thap_cam,Cơm chiên thập cẩm,Mixed fried rice,dish,185,6.0,28.0,5.5,300,0.7,True,https://grasso.com.vn/source/image/150898-cach-lam-com-rang.jpg
+416,com_chien_hai_san,Cơm chiên hải sản,Seafood fried rice,dish,177,8.0,26.0,4.5,300,0.7,True,https://i.pinimg.com/originals/93/43/49/9343499bd7b18da83457064c5f381140.jpg
+417,com_chien_ga,Cơm chiên gà,Chicken fried rice,dish,185,9.0,26.0,5.0,300,0.7,True,https://cdn3.ivivu.com/2020/10/huong-dan-lam-com-chien-ga-xe-gion-toi-ngon-kho-cuong-ivivu-01.jpg
+418,com_thit_nuong,Cơm thịt nướng,Rice with grilled pork,dish,177,9.0,25.0,4.5,450,0.8,True,https://preview.redd.it/23u20h6ml8851.jpg?auto=webp&s=14696313f7fda6de2c3c5c77353029b0995b3cf6
+419,com_ga_xoi_mo,Cơm gà xối mỡ,Rice with crispy fried chicken,dish,190,10.0,24.0,6.0,450,0.8,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_6_638374928096209198_com-ga-xoi-mo-bao-nhieu-calo.jpg
+420,com_dia_binh_dan,Cơm đĩa bình dân,Everyday rice plate with side dishes,dish,148,7.0,22.0,3.5,450,0.8,True,https://cafefcdn.com/203337114487263232/2023/10/18/andy0048-1686209906795160852839-1686213734212-16862137344041891819075-169759907106926633594-1697602313604-16976023137131984574057-1697612918387-1697612918473847496811.jpg
+421,kimbap,Kimbap,Korean seaweed rice roll,dish,155,5.0,28.0,2.5,150,0.9,True,https://tiffycooks.com/wp-content/uploads/2023/04/B44707E0-5F0C-4A55-8105-F229CDF145E3-scaled.jpg
+422,onigiri,Cơm nắm,Japanese rice ball,dish,170,4.0,35.0,1.5,110,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/cach_lam_com_nam_nhan_thit_heo_thumb_2e22f0b4b4.JPG
+423,xoi_chien_phong,Xôi chiên phồng,Fried sticky rice puff,dish,283,6.0,40.0,11.0,120,0.5,True,https://bizweb.dktcdn.net/100/514/078/products/chuyen-de-hoc-cach-lam-xoi-chien-phong-rosa-bien-hoa-dong-nai-9-5ce9ae5c-dd78-4bc0-9e67-036e36f3cf3b-e1abf58f-df14-47a6-91f1-c593c4bbcbce-e9976af3-cebb-437a-acfa-f00f23d26fc9.jpg?v=1724224172697
+424,xoi_khuc,Xôi khúc,Sticky rice with cudweed leaf,dish,200,5.0,36.0,4.0,150,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_21_638335069792013848_xoi-khuc-1-1.jpeg
+425,xoi_dau_den,Xôi đậu đen,Sticky rice with black beans,dish,178,5.0,35.0,2.0,150,0.9,True,http://www.2liv3.com/wp-content/uploads/user2676/post94390/EB8403F5-4CBC-42A9-8E23-9D46B396FCD4.jpeg?time=1554231463
+426,xoi_ngu_sac,Xôi ngũ sắc,Five-colour sticky rice,dish,190,4.0,38.0,2.5,150,0.9,True,https://www.lorca.vn/wp-content/uploads/2022/12/2de27ea0ec23375f229d145c9546edab-scaled.jpg
+427,com_lam,Cơm lam,Bamboo tube sticky rice,dish,185,4.0,40.0,1.0,100,0.9,True,https://bloganchoi.com/wp-content/uploads/2016/10/com-lam-tay-nguyen-1-chon.jpg
+428,thit_heo_xao_sa_ot,Thịt heo xào sả ớt,Lemongrass chili stir-fried pork,protein,209,18.0,5.0,13.0,100,0.9,True,https://media.tripmap.vn/marketplace/recipes/2026/03/heo-rung-xao-sa-ot-featured-1774065066-0-ng52-full.webp
+429,thit_rang_chay_canh,Thịt rang cháy cạnh,Crispy pan-fried pork,protein,237,16.0,5.0,17.0,100,0.9,True,https://cookbeo.com/media/2020/06/50092213/thit-rang-chay-canh.jpg
+430,thit_heo_tam_bot_chien,Thịt heo tẩm bột chiên,Breaded fried pork cutlet,protein,286,16.0,15.0,18.0,100,0.7,True,http://sushiworld.com.vn/wp-content/uploads/2025/03/9-1024x1024.png
+431,thit_heo_la_lot,Thịt heo lá lốt,Pork wrapped in betel leaf,protein,246,15.0,6.0,18.0,100,0.8,True,https://cdn.tgdd.vn/2021/06/CookProduct/93a1d617-670f-4c0e-a011-da1fca6a4e6e-1200x676.jpg
+432,gan_heo_xao,Gan heo xào,Stir-fried pork liver,protein,164,19.0,4.0,8.0,100,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/gan_heo_xao_e4b460bb61.jpg
+433,bo_xao_rau_muong,Bò xào rau muống,Beef with water spinach,protein,135,13.0,5.0,7.0,200,0.7,True,https://product.hstatic.net/200000887561/product/mon_8__1__449a2e638e924188b6e63aa4758288cb_master.jpg
+434,ga_nuong_mat_ong,Gà nướng mật ong,Honey grilled chicken,protein,210,24.0,6.0,10.0,150,0.9,True,https://thucphamplaza.com/wp-content/uploads/ga-nuong-mat-ong-anh-bai-1-1067x800.jpg
+435,canh_ga_chien_bo,Cánh gà chiên bơ,Butter fried chicken wings,protein,265,20.0,8.0,17.0,120,0.8,True,https://file.hstatic.net/200000700229/article/canh-ga-chien-nuoc-mam-bo-toi-1_be8abe2fec9048fcb5da4f79054cb17a.jpg
+436,ga_popcorn,Gà popcorn,Popcorn chicken,protein,284,17.0,18.0,16.0,100,0.6,True,https://img.handmadev.com/photos/2026/03/ga-popcorn-de-thuong-gion-rum-khong-can-dau.jpg
+437,ga_hap_hanh,Gà hấp hành,Scallion steamed chicken,protein,167,25.0,1.0,7.0,150,0.9,True,https://cookbeo.com/media/2020/07/chan-ga-hap-hanh-2/chan-ga-hap-hanh-16x9.jpg
+438,ga_nau_nam,Gà nấu nấm,Chicken and mushroom stew,protein,93,9.0,3.0,5.0,300,1.0,True,https://cookbeo.com/media/2021/05/ga-nau-nam/ga-nau-nam-5x7.jpg
+439,ga_ham_thuoc_bac,Gà hầm thuốc bắc,Chicken herbal soup,protein,152,16.0,4.0,8.0,300,1.0,True,https://bepmina.vn/wp-content/uploads/2022/01/cach-lam-ga-ham-thuoc-bac.jpeg
+440,vit_nau_chao,Vịt nấu chao,Duck simmered in fermented tofu,protein,227,18.0,5.0,15.0,150,0.9,True,https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/1/19/vit-nau-chao-pham-thanh-hue-1927.jpg?width=0&s=Wuo2g_21tZyX_-o7xnPaMg
+441,ngan_quay,Ngan quay,Roast Muscovy duck,protein,219,20.0,1.0,15.0,120,0.9,True,http://missbusinessvietnam.net/wp-content/uploads/2025/03/b5fc4f39-447d-4a74-9a61-bb379b24ab05.jpg
+442,bo_cau_quay,Bồ câu quay,Roast pigeon,protein,246,20.0,1.0,18.0,100,0.9,True,https://product.hstatic.net/200000829665/product/chim_bo_cau_quay_thao_moc_c5331983d6204f2686073a1535d9574d_master.jpg
+443,tho_nuong,Thỏ nướng,Grilled rabbit,protein,149,26.0,0.0,5.0,100,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/cach_uop_tho_nuong_thumb_8d723772f2.JPG
+444,trung_long_dao,Trứng gà lòng đào,Soft-boiled egg,protein,151,12.0,1.0,11.0,50,1.0,True,https://afamilycdn.com/150157425591193600/2021/1/18/13954462134325218501794577679968131207594434o-16109418038921618126988.jpg
+445,trung_hap,Trứng hấp,Steamed egg custard,protein,86,7.0,2.0,5.5,150,1.0,True,https://www.lorca.vn/wp-content/uploads/2024/07/gyeranjjim-before-scaled.jpg
+446,trung_chien_thit,Trứng chiên thịt,Omelette with minced pork,protein,191,12.0,2.0,15.0,150,0.9,True,https://bepxua.vn/wp-content/uploads/2021/07/trung-chien-thit-scaled.jpg
+447,trung_xao_ca_chua,Trứng xào cà chua,Tomato and egg stir-fry,protein,120,7.0,5.0,8.0,150,0.9,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_2_29_638447945331653453_cach-lam-trung-xao-ca-chua-1.jpg
+448,dau_hu_non,Đậu hũ non,Silken tofu,protein,55,5.0,2.0,3.0,100,1.0,True,https://cookbeo.com/media/2021/08/dau-hu-non-sot-thit-bam/dau-hu-non-sot-thit-bam.jpg
+449,ca_chien_sot_chua_ngot,Cá chiên sốt chua ngọt,Sweet and sour fried fish,protein,193,16.0,12.0,9.0,150,0.9,True,https://cdn-www.vinid.net/fcc08a8a-cover-22.jpg
+450,ca_com_chien_gion,Cá cơm chiên giòn,Crispy fried anchovies,protein,279,18.0,18.0,15.0,80,0.4,True,https://lacvienpleiku.com/wp-content/uploads/2024/07/5.-Ca-com-chien-gion-4.jpg
+451,ca_thu_chien,Cá thu chiên,Fried mackerel,protein,244,22.0,3.0,16.0,120,0.9,True,https://phucfood.vn/wp-content/uploads/2023/10/ca-thu-nuong-17.jpg
+452,ca_saba_nuong,Cá saba nướng,Grilled saba mackerel,protein,249,24.0,0.0,17.0,100,0.9,True,https://haisanmino.com/wp-content/uploads/2024/09/ca-saba-nuong-muoi-ot-1-1536x1152.jpg
+453,ca_dieu_hong_chien,Cá diêu hồng chiên,Fried red tilapia,protein,177,18.0,6.0,9.0,200,0.9,True,https://bepmina.vn/wp-content/uploads/2022/01/cach-lam-ca-dieu-hong-chien-gion-1.jpeg
+454,ca_hoi_song,Cá hồi sashimi,Salmon sashimi,protein,134,20.0,0.0,6.0,100,0.9,True,https://file.hstatic.net/200000692767/file/cach-lam-sashimi-ca-hoi__8_.jpg
+455,ca_ngu_sashimi,Cá ngừ sashimi,Tuna sashimi,protein,124,28.0,0.0,1.3,100,0.9,True,https://haisannamchau.vn/wp-content/uploads/2024/04/ca-ngu-sashimi-3-889x1024.jpg
+456,tom_hum_hap,Tôm hùm hấp,Steamed lobster,protein,95,21.0,0.5,1.0,200,0.7,True,https://tomhumviet.com/wp-content/uploads/2023/11/tom-hum-luoc-1.jpg
+457,tom_rang_muoi,Tôm rang muối,Salt-roasted shrimp,protein,120,20.0,2.0,3.5,100,0.8,True,https://img.handmadev.com/photos/2026/02/tom-rang-muoi-gion-rum-thom-lung-la-chanh.jpg
+458,ghe_hap,Ghẹ hấp,Steamed blue crab,protein,78,15.0,0.0,1.0,150,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(100)/ghe_hap_sa_thumb_9d32e17b10.jpg
+459,cua_rang_me,Cua rang me,Tamarind crab,protein,146,13.0,10.0,6.0,200,0.9,True,https://images.squarespace-cdn.com/content/v1/52d3fafee4b03c7eaedee15f/1677539420561-X71SUGJBUPMPX1KH276D/2023_02_27EOS+M56434.jpg
+460,cua_rang_muoi,Cua rang muối,Salt-roasted crab,protein,130,14.0,5.0,6.0,150,0.9,True,https://bichcau1.com/wp-content/uploads/2024/11/cua-rang-muoi-2.jpg
+461,so_huyet_xao_toi,Sò huyết xào tỏi,Garlic stir-fried blood cockles,protein,117,11.0,7.0,5.0,150,0.9,True,https://cdn.phunuvagiadinh.vn/minhthu/auto/14_6_2022/aq-2022-06-15-23-13.jpg
+462,oc_huong_xao_bo_toi,Ốc hương xào bơ tỏi,Sweet snails in garlic butter,protein,162,12.0,6.0,10.0,150,0.9,True,https://cookbeo.com/media/2020/07/oc-huong-xao-bo-toi/thumbnails/oc-huong-xao-bo-toi-5x7-1024.jpg
+463,bach_tuoc_nuong,Bạch tuộc nướng,Grilled octopus,protein,126,24.0,3.0,2.0,100,0.8,True,https://bepmina.vn/wp-content/uploads/2021/09/nuong-bach-tuoc.jpeg
+464,luon_xao_lan,Lươn xào lăn,Stir-fried eel with curry,protein,188,16.0,4.0,12.0,150,0.9,True,https://product.hstatic.net/200000408931/product/luon_xao_lan_da28d686d23e4587b37cbdcdee42d59b_master.jpg
+465,rau_den_luoc,Rau dền luộc,Boiled amaranth,vegetable,29,2.5,4.0,0.3,100,0.5,True,https://i.pinimg.com/originals/d9/eb/2e/d9eb2ea9e22c1052915b5898441c0b4b.jpg
+466,rau_lang_luoc,Rau lang luộc,Boiled sweet potato leaves,vegetable,27,2.5,3.5,0.3,100,0.5,True,https://bepmina.vn/wp-content/uploads/2021/12/rau-lang-luoc-scaled.jpeg
+467,rau_lang_xao_toi,Rau lang xào tỏi,Garlic stir-fried sweet potato leaves,vegetable,58,2.5,4.0,3.5,100,0.5,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_14_638408650008789264_rau-lang-xao-toi.jpeg
+468,cai_ngot_xao,Cải ngọt xào,Stir-fried choy sum,vegetable,62,2.5,4.0,4.0,100,0.5,True,https://img-global.cpcdn.com/recipes/bc1a87b134387c07/1200x630cq80/photo.jpg
+469,cai_bo_xoi_luoc,Cải bó xôi luộc,Boiled spinach,vegetable,24,2.5,2.8,0.3,100,0.5,True,https://cookbeo.com/media/2021/05/cai-bo-xoi-luoc/cai-bo-xoi-cham-xi-dau.jpg
+470,mang_tay_xao,Măng tây xào,Stir-fried asparagus,vegetable,53,2.5,4.0,3.0,100,0.6,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_19_638333391831475535_cach-lam-mang-tay-title.jpg
+471,mang_luoc,Măng luộc,Boiled bamboo shoots,vegetable,33,2.6,5.0,0.3,100,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/Cover_3e9e8d4a89.jpg
+472,mang_xao,Măng xào,Stir-fried bamboo shoots,vegetable,70,2.5,5.0,4.5,100,0.7,True,https://gcs.tripi.vn/public-tripi/tripi-feed/img/473897XqG/mang-xao-thit.jpg
+473,dau_bap_luoc,Đậu bắp luộc,Boiled okra,vegetable,27,1.9,4.5,0.2,100,0.7,True,https://cookbeo.com/media/2021/05/dau-bap-luoc/dau-bap-luoc.jpg
+474,cu_cai_trang,Củ cải trắng,"Daikon, raw",vegetable,20,0.6,4.1,0.1,100,0.9,True,https://bizweb.dktcdn.net/100/435/899/products/cu-cai-1739367608199.jpg?v=1739367644623
+475,cu_den_luoc,Củ dền luộc,Boiled beetroot,vegetable,49,1.7,10.0,0.2,100,0.9,True,https://gcs.tripi.vn/public-tripi/tripi-feed/img/475023FRD/boil-beets-step-15.jpg
+476,su_hao,Su hào,"Kohlrabi, raw",vegetable,33,1.7,6.2,0.1,100,0.9,True,https://cdn-i.vtcnews.vn/upload/2023/11/11/ipiccyimage---2023-11-11t225456349-22544090.jpg
+477,su_su,Su su,"Chayote, raw",vegetable,22,0.8,4.5,0.1,100,0.9,True,https://thumbs.dreamstime.com/z/raw-green-organic-chayote-ready-to-eat-66112350.jpg
+478,kho_qua,Khổ qua,"Bitter melon, raw",vegetable,21,1.0,3.7,0.2,100,0.8,True,https://cdn.tgdd.vn/2022/02/CookDish/cach-bao-quan-kho-qua-va-bao-quan-canh-kho-qua-nhoi-thit-duoc-avt-1200x676.jpg
+479,kho_qua_xao_trung,Khổ qua xào trứng,Bitter melon stir-fried with egg,vegetable,120,6.0,6.0,8.0,150,0.8,True,https://thucphamantoan.net/wp-content/uploads/2023/04/thiet_ke_chua_co_ten__13__265add19cfca4ab187f62cc4a3afe6e8-1.jpg
+480,ot_chuong,Ớt chuông,"Bell pepper, raw",vegetable,31,1.0,6.0,0.3,100,0.6,True,https://vuonnhadalat.com/upload/baiviet/copy-of-baby-6591.jpg
+481,hanh_tay,Hành tây,"Onion, raw",vegetable,43,1.1,9.3,0.1,100,0.9,True,https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2026/4/25/hanh-tay-2541-17771188355872029930975.png
+482,ca_phao_muoi,Cà pháo muối,Pickled Vietnamese eggplant,vegetable,30,1.5,5.0,0.4,50,0.8,True,https://cookbeo.com/media/2020/06/227723187/ca-muoi-5x7.jpg
+483,rau_xao_thap_cam,Rau xào thập cẩm,Mixed stir-fried vegetables,vegetable,70,2.5,7.0,3.5,150,0.6,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_3_5_638452577178341735_rau-xao-thap-cam.jpg
+484,nam_kim_cham,Nấm kim châm,Enoki mushrooms,vegetable,45,2.7,7.8,0.3,100,0.5,True,https://monngonmoingay.com/wp-content/uploads/2023/08/Chon-mua-nam-kim-cham-tuoi-ngon-va-so-che-sao-cho-dung-cach.jpg
+485,salad_ca_ngu,Salad cá ngừ,Tuna salad,dish,127,10.0,6.0,7.0,200,0.7,True,https://trangtien.net/wp-content/uploads/2021/09/trangtien-net-salad-ca-ngu.jpg
+486,salad_ga,Salad gà,Chicken salad,dish,109,12.0,5.0,4.5,250,0.5,True,https://bepmina.vn/wp-content/uploads/2021/07/salad-uc-ga-dau-giam.jpg
+487,salad_caesar,Salad Caesar,Caesar salad,dish,129,6.0,6.0,9.0,250,0.5,True,https://rians.com/wp-content/uploads/2024/04/1000038128.jpg
+488,salad_trai_cay,Salad trái cây,Fruit salad,dish,57,0.8,13.0,0.2,200,0.9,True,https://iamsalad.com/wp-content/uploads/2021/07/1-5-cach-lam-salad-trai-cay-tot-cho-suc-khoe-gia-dinh.jpg
+489,goi_tom_thit,Gỏi tôm thịt,Shrimp and pork salad,dish,120,9.0,12.0,4.0,200,0.7,True,https://bepmina.vn/wp-content/uploads/2021/07/nguyen-lieu-lam-goi-cuon-tom-thit-1536x1152.jpg
+490,goi_bap_chuoi,Gỏi bắp chuối,Banana blossom salad,dish,104,6.0,12.0,3.5,200,0.6,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_18_638384570958989860_goi-bap-chuoi.jpg
+491,goi_xoai,Gỏi xoài,Green mango salad,dish,98,3.0,18.0,1.5,200,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/goi_xoai_kho_ca_sac_0_1_1_a3abc53c2f.jpg
+492,goi_cuon_chay,Gỏi cuốn chay,Vegetarian fresh spring rolls,dish,110,3.0,20.0,2.0,120,0.8,True,https://images.cookjunkie.com/recipes/fd078475d57df1189c1c629af1f42fe09ac5596f8f413b41081a59fd4dbad32e.jpg
+493,goi_vit,Gỏi vịt,Duck salad,dish,138,13.0,8.0,6.0,200,0.7,True,https://marketingreview.vn/wp-content/uploads/2022/12/Hinh-2-compressed-1.jpg
+494,goi_sua,Gỏi sứa,Jellyfish salad,dish,82,8.0,8.0,2.0,200,0.7,True,https://www.lorca.vn/wp-content/uploads/2024/04/434032069_7640931499263436_4699745006995506713_n.jpg
+495,nom_du_du_kho_bo,Nộm đu đủ khô bò,Papaya salad with dried beef,dish,99,6.0,13.0,2.5,150,0.7,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/Nom_du_du_bo_kho_1_a1998b69e9.jpg
+496,tom_yum,Canh tom yum,Tom yum soup,dish,46,4.0,3.0,2.0,300,1.0,True,https://thailansensetravel.com/view/at_canh-chua-tom-yum_deb941368f8faad2b8b689c953cc050f.jpg
+497,sup_kem_bi_do,Súp kem bí đỏ,Cream of pumpkin soup,dish,61,1.5,8.0,2.5,250,1.0,True,https://herbalpizzasteak.vn/wp-content/uploads/2025/12/z7060180143624_70dbba17bf319570027376b1e4159c6e-e1767088312645.jpg
+498,sup_ga_ngo,Súp gà ngô,Chicken and corn soup,dish,50,3.0,6.0,1.5,250,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_10_15_638329631386167952_sup-ga-ngo-nam-thumb.jpg
+499,sup_mang_tay_cua,Súp măng tây cua,Asparagus crab soup,dish,41,3.0,5.0,1.0,250,1.0,True,https://cdn.tgdd.vn/2020/10/CookRecipe/Avatar/sup-mang-tay-tom-thumbnail.jpg
+500,tteokbokki,Tokbokki,Korean spicy rice cakes,dish,177,3.5,34.0,3.0,250,0.9,True,https://chaovietnam.com.vn/wp-content/uploads/Artboard-1@2x.png
+501,udon,Mì udon,Udon noodle soup,dish,83,3.0,16.0,0.8,450,1.0,True,https://file.hstatic.net/1000030244/file/cach-nau-mi-udon-cho-be-daohaisan4_f84579c18cd144949bc9ef21d2d0eaff_master.jpeg
+502,com_ca_ri_nhat,Cơm cà ri Nhật,Japanese curry rice,dish,152,5.0,24.0,4.0,400,0.9,True,https://img.handmadev.com/photos/2024/06/cong-thuc-lam-mon-com-ca-ri-nhat-ban.jpg
+503,tonkatsu,Tonkatsu,Breaded pork cutlet,protein,267,18.0,15.0,15.0,120,0.7,True,https://bakeafter.com/wp-content/uploads/2026/01/BakeAfter-How-To-Make-Tonkatsu-from-Japan-1920x1024.jpg
+504,takoyaki,Takoyaki,Octopus balls,dish,188,7.0,22.0,8.0,100,0.6,True,https://sowherenext.co/wp-content/uploads/2020/05/ezgif.com-webp-to-jpg.jpg
+505,pad_thai,Pad Thái,Pad Thai,dish,166,6.0,22.0,6.0,300,0.8,True,https://lemongrassfresh.com/wp-content/uploads/2020/05/pad-thai-scaled.jpg
+506,taco,Taco,Taco,dish,224,9.0,20.0,12.0,100,0.5,True,https://wallpapers.com/images/hd/taco-bell-pictures-xb07g7tt1j3czy93.jpg
+507,doner_kebab,Bánh mì Thổ Nhĩ Kỳ,Doner kebab wrap,dish,217,12.0,22.0,9.0,250,0.6,True,https://1.bp.blogspot.com/-cKLK5DgI6xU/YDBNHFjowZI/AAAAAAAC7rU/6UEMFwI6MHASSYdKDLWvsnlBvBG_UROKgCNcBGAsYHQ/s2048/Banh-mi-kebab-torki-phu-hop-khau-vi-viet-nam%2B%25282%2529.jpg
+508,mi_y_sot_kem,Mì Ý sốt kem,Creamy carbonara pasta,dish,172,5.0,20.0,8.0,300,0.8,True,https://media.tripmap.vn/marketplace/recipes/2026/03/mi-y-sot-kem-chesse-featured-1774183261-0-8ibp-full.webp
+509,khoai_tay_nuong,Khoai tây nướng,Baked potato,staple,95,2.5,21.0,0.1,150,0.9,True,https://afamilycdn.com/2017/khoai-tay-nuong-dau-olive-7-1507818836449.jpg
+510,bun_gao_lut,Bún gạo lứt,"Brown rice noodles, cooked",staple,113,2.3,24.0,0.9,200,0.7,True,https://noomfood.com/wp-content/uploads/2023/08/Bun-gao-lut-HR-vi-mang-min.jpg
+511,banh_gao,Bánh gạo,Rice cracker,dish,380,7.0,80.0,3.5,30,0.2,True,https://voivuive.com/wp-content/uploads/2025/01/Banh-gao-All.png
+512,granola,Granola,Granola,staple,476,10.0,64.0,20.0,40,0.4,True,https://i.pinimg.com/originals/33/b1/94/33b194e3345add3625413d90f5f25fde.jpg
+513,che_dau_do,Chè đậu đỏ,Sweet red bean soup,dish,101,3.0,20.0,1.0,250,1.0,True,https://bizweb.dktcdn.net/100/435/899/products/ban-sao-cua-mau-1692871286858.jpg?v=1692871511023
+514,che_dau_trang,Chè đậu trắng,Sweet white bean soup,dish,97,2.5,20.0,0.8,250,1.0,True,https://docungtamlinh.net/wp-content/uploads/2021/01/che-dau-trang-7-2048x2048.jpg
+515,che_banh_lot,Chè bánh lọt,Pandan jelly noodle dessert,dish,134,1.5,24.0,3.5,250,1.0,True,https://static-images.vnncdn.net/files/publish/2023/6/7/che-lot-vov-1-553.jpg
+516,che_khoai_mon,Chè khoai môn,Taro dessert,dish,109,1.5,20.0,2.5,250,1.0,True,https://media-cdn-v2.laodong.vn/storage/newsportal/2026/5/10/1699313/2.jpg
+517,che_thap_cam,Chè thập cẩm,Mixed bean and jelly dessert,dish,106,2.0,21.0,1.5,300,1.0,True,https://media.phunutoday.vn/files/quynh.nguyen/2017/03/10/10cong-thuc-nau-che-thap-cam-truyen-thong-thom-ngon-cho-ngay-he-phunutodayvn-1210-phunutoday.jpg
+518,che_xoai,Chè xoài,Mango dessert with tapioca,dish,99,1.0,18.0,2.5,250,1.0,True,https://afamilycdn.com/150157425591193600/2024/4/17/1713378809-94bf3a8d-e736-4207-bb69-2e0d328827e2faceimage-1713379213436993342926.jpeg
+519,che_hat_sen,Chè hạt sen,Sweet lotus seed soup,dish,93,2.0,19.0,1.0,250,1.0,True,https://cdn.tgdd.vn/2021/04/CookProduct/chehatsen1200-1200x676-1.jpg
+520,banh_su_kem,Bánh su kem,Cream puff,dish,277,6.0,25.0,17.0,60,0.4,True,https://savourebakery.com/storage/images/san-pham/Banh-lanh/436234970-841978384626757-6998579166814659493-N.jpg
+521,tiramisu,Tiramisu,Tiramisu,dish,276,5.0,28.0,16.0,100,0.7,True,https://www.sanjanafeasts.co.uk/wp-content/uploads/2020/12/IMG_0008-4.jpg
+522,banh_pho_mai,Bánh phô mai,Cheesecake,dish,324,5.5,26.0,22.0,100,0.8,True,http://www.savourydays.com/wp-content/uploads/2021/05/IMG_8882.jpg
+523,brownie,Brownie,Brownie,dish,467,5.0,60.0,23.0,50,0.7,True,https://recipesforhome.com/wp-content/uploads/2026/04/the-ultimate-fudgy-homemade-brownies-preparation-69d82195ec727.jpg
+524,banh_cracker,Bánh cracker,Cracker,dish,438,8.0,70.0,14.0,30,0.3,True,https://bizweb.dktcdn.net/100/512/219/products/sr2.jpg?v=1730339511693
+525,keo_me_xung,Kẹo mè xửng,Sesame peanut candy,dish,460,10.0,60.0,20.0,30,0.8,True,https://dacsannguyenha.com/storage/photos/5/DacSanHue/64a2c6ee6349e.jpeg
+526,keo_deo,Kẹo dẻo,Gummy candy,dish,332,6.0,77.0,0.0,30,1.0,True,https://salt.tikicdn.com/ts/product/ca/95/cd/2bd5289f5e822fd762936f5617a4c5aa.jpg
+527,socola_sua,Sô-cô-la sữa,Milk chocolate,dish,540,7.5,60.0,30.0,30,1.1,True,https://product.hstatic.net/1000141988/product/so_co_la_sua__alfredo_110g__2__5e58b69bab6241d4a1bef93beb98b42a.jpg
+528,socola_den,Sô-cô-la đen,Dark chocolate,dish,539,5.0,60.0,31.0,30,1.1,True,https://dungculambanh.com.vn/wp-content/uploads/2026/11/z7666016335752_d9fc6e71b9e0066debf649fd12bb02a0-1.jpg
+529,mut_gung,Mứt gừng,Candied ginger,dish,325,0.5,80.0,0.3,30,0.9,True,https://bepmina.vn/wp-content/uploads/2022/12/sen-mut-gung-lat.jpeg
+530,o_mai,Ô mai,Preserved plum candy,dish,233,1.0,56.0,0.5,30,0.9,True,https://media-cdn-v2.laodong.vn/storage/newsportal/2024/6/13/1352566/O-Mai.jpg
+531,banh_phu_the,Bánh phu thê,Husband and wife cake,dish,330,5.0,55.0,10.0,50,0.9,True,https://www.tierra.vn/wp-content/uploads/2024/11/banh-phu-thue-ngay-cuoi.webp
+532,banh_trung_thu_thap_cam,Bánh nướng thập cẩm,Baked mooncake with mixed filling,dish,399,6.0,60.0,15.0,150,1.0,True,https://vinabisca.vn/wp-content/uploads/2025/08/70-13.png
+533,banh_deo,Bánh dẻo,Snowskin mooncake,dish,332,4.0,70.0,4.0,100,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/banh_deo_nhan_dau_xanh_trung_muoi_01_7625dd29d2.jpg
+534,bo_dau_phong,Bơ đậu phộng,Peanut butter,dish,630,25.0,20.0,50.0,20,1.1,True,https://cdn.hstatic.net/products/200001150911/ite_2024_bo-dau-phong-510-g---100.000_185ff14187934e18b4da5232b7baf2ba_f337b460a7ba49a984ccfddd249efbcc_master.jpg
+535,socola_hazelnut,Sô-cô-la hạt phỉ,Chocolate hazelnut spread,dish,535,6.0,58.0,31.0,20,1.1,True,https://bizweb.dktcdn.net/100/441/025/products/photoroom-20240122-130613-jpeg.jpg?v=1705905038220
+536,sua_dac,Sữa đặc,Sweetened condensed milk,dish,330,8.0,55.0,8.7,20,1.3,True,https://www.ptaste.vn/uploads/source/hinh-san-pham/duong-sua/sua/sua-0000s-0002-layer-527.jpg
+537,mat_ong,Mật ong,Honey,dish,329,0.3,82.0,0.0,10,1.4,True,https://sanphamgiatruyen.com/wp-content/uploads/2023/04/z4185980224055_ac68d0fece85edc011407a94e3cfe30f.jpg
+538,tran_chau,Trân châu,"Tapioca pearls, cooked",dish,160,0.1,40.0,0.0,50,1.1,True,https://dolambanhdanang.com/wp-content/uploads/2025/04/tran-chau-tuoi-duong-den-kun-han-hop-2kg-1742879325.jpeg
+539,thach_dua,Thạch dừa,Nata de coco,dish,36,0.0,9.0,0.0,50,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/thach_dua_hat_chia_cacdb0623d.jpg
+540,sung,Sung,Fig,fruit,82,0.8,19.0,0.3,100,0.9,True,https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/02/sung-jin-woo-featured-image.jpg
+541,viet_quat,Việt quất,Blueberry,fruit,64,0.7,14.5,0.3,100,0.7,True,https://bloganchoi.com/wp-content/uploads/2019/10/qua-viet-quat.jpg
+542,dau_tam,Dâu tằm,Mulberry,fruit,48,1.4,9.8,0.4,100,0.8,True,https://product.hstatic.net/200000619097/product/zhu00365_4_1fa2fd06de674a129813e28c15458794_master.jpg
+543,tao_ta,Táo ta,Jujube,fruit,87,1.2,20.0,0.2,100,0.9,True,http://file.hstatic.net/200000199139/article/oxi-house-cay-tao-ta_bd302fbaaa9a44509c0eafabc1425a29.jpg
+544,hong_gion,Hồng giòn,Persimmon,fruit,78,0.6,18.6,0.2,150,0.9,True,https://hoaquafuji.com/storage/app/media/hong-gion-new-zealand-2-min.jpg
+545,luu,Lựu,Pomegranate,fruit,93,1.7,18.7,1.2,100,0.9,True,https://product.hstatic.net/200000186977/product/qua-luu-do-an-do_43d7f4f2dc2c43e5acaaa05637d2a70d_master.jpg
+546,chuoi_say,Chuối sấy,Dried banana,fruit,344,2.5,80.0,1.5,30,0.5,True,https://product.hstatic.net/200000684957/product/chuoi-say_eb3d33f46562454d838a53f89988d27b_master.jpg
+547,mit_say,Mít sấy,Dried jackfruit chips,fruit,450,3.0,60.0,22.0,30,0.2,True,https://product.hstatic.net/200000619097/product/zhu02548_5_a1aced21b6354f509f8480aa7cf95f0e_master.jpg
+548,nho_kho,Nho khô,Raisins,fruit,333,3.1,79.0,0.5,30,0.7,True,https://nuday.vn/cdn/nho-4.jpg
+549,cha_la,Chà là,Dates,fruit,314,2.5,75.0,0.4,30,1.0,True,https://traicayxanh.vn/wp-content/uploads/2024/04/Cha-la-do-tuoi-1536x1004.jpg
+550,tao_say,Táo sấy,Dried apple chips,fruit,259,1.0,63.0,0.3,30,0.3,True,https://nongsandalat.vn/wp-content/uploads/2023/11/tao-say-deo-4.jpg
+551,tra_o_long,Trà ô long,"Oolong tea, unsweetened",drink,1,0.0,0.2,0.0,250,1.0,True,https://cdn1848.cdn4s4.io.vn/media/san-pham/tra-cao-cap/3_4.jpg
+552,tra_oi_hong,Trà ổi hồng,Pink guava tea,drink,40,0.2,9.5,0.0,400,1.0,True,https://wujiateavn.com/wp-content/uploads/2025/12/MHLM.png
+553,tra_hoa_cuc,Trà hoa cúc,Chamomile tea with sugar,drink,24,0.0,6.0,0.0,250,1.0,True,https://sasaki.com.vn/wp-content/uploads/2022/08/lam-hoa-cuc-kho-pha-tra_01.jpg
+554,tra_gung_mat_ong,Trà gừng mật ong,Ginger honey tea,drink,30,0.0,7.5,0.0,250,1.0,True,https://thucphamplaza.com/wp-content/uploads/products_img/vn-11134207-7ras8-m13jn85cb8v3fc.jpg
+555,tra_atiso,Trà atiso,Artichoke tea,drink,25,0.2,6.0,0.0,250,1.0,True,https://www.teerangathome.com/wp-content/uploads/2024/04/artichoke-tea-vietnamese-3-1.jpg
+556,tra_da_duong,Trà đá đường,Sweet iced tea,drink,30,0.0,7.5,0.0,300,1.0,True,https://p16-va.lemon8cdn.com/tos-alisg-v-a3e477-sg/owSEbfAUQH0bI9AGfeS2fP2JvgL7A6A2ATS4K2~tplv-tej9nj120t-origin.webp
+557,nuoc_hat_chia,Nước hạt chia,Chia seed drink,drink,29,0.5,5.5,0.5,300,1.0,True,http://banhkeolongthanh.com/wp-content/uploads/2018/11/NUOC-CHABAA-CHIA.jpg
+558,nuoc_che_xanh,Nước chè xanh,Sweetened green tea,drink,24,0.0,6.0,0.0,300,1.0,True,https://cdn-i.vtcnews.vn/upload/2024/09/04/ipiccyimage-82-11022034.jpg
+559,nuoc_la_han_qua,Nước la hán quả,Monk fruit tea,drink,30,0.0,7.5,0.0,300,1.0,True,https://duoclieuhoabinh.net.vn/wp-content/uploads/2021/01/huong-dan-lam-qua-la-han-cho-tre-em-dung-cach.jpg
+560,tra_thai_xanh,Trà Thái xanh,Thai green milk tea,drink,91,1.0,16.0,2.5,500,1.0,True,https://www.lorca.vn/wp-content/uploads/2025/04/3-37.jpg
+561,tra_sua_matcha,Trà sữa matcha,Matcha milk tea,drink,84,1.0,15.0,2.2,500,1.0,True,https://photo2.tinhte.vn/data/attachment-files/2025/10/8870736_tra_sua_matcha.jpg
+562,tra_sua_pho_mai,Trà sữa phô mai,Milk tea with cheese foam,drink,111,2.5,15.0,4.5,500,1.0,True,https://www.homitatea.com/uploads/products/milktea/z3960773334871_d6ca85b4a7982f5087a2c7748edcfdbe.jpg
+563,sua_tuoi_tran_chau_duong_den,Sữa tươi trân châu đường đen,Brown sugar boba milk,drink,115,2.5,20.0,3.0,500,1.0,True,https://img.mservice.com.vn/common/u/05e07d15ed1a84ee51cdfe60756960e55412b5dcd748a2e496a53522eb6597fa/0dd28782-6076-4251-8980-39fda160bd62cet3_36s.jpg
+564,tra_trai_cay,Trà trái cây,Fruit tea,drink,41,0.2,10.0,0.0,400,1.0,True,https://icdn.one/upload/2023/03/15/20230315031732-614234df.jpg
+565,matcha_latte,Matcha latte,Matcha latte,drink,64,2.4,5.6,3.0,350,1.0,True,https://luxuo.vn/wp-content/uploads/2024/11/matcha-5-matcha-boba-tea-5.jpg
+566,ca_cao_da,Ca cao đá,Iced cocoa,drink,73,2.5,10.0,2.5,300,1.0,True,https://kotavn.com/wp-content/uploads/2023/05/cacao-sua-chua-bao-nhieu-calo2.jpg
+567,espresso,Espresso,Espresso,drink,3,0.1,0.5,0.1,60,1.0,True,https://static.vecteezy.com/system/resources/previews/023/438/448/original/espresso-coffee-cutout-free-png.png
+568,americano,Americano,Americano,drink,2,0.1,0.0,0.0,250,1.0,True,https://elzateacoffeestudio.com/images/2026/04/1156-sparkling-iced-americano-with-effervescent-bubbles-and-lemon-twist.webp
+569,ca_phe_sua_tuoi,Cà phê sữa tươi,Coffee with fresh milk,drink,44,2.0,5.0,1.8,250,1.0,True,https://photo2.tinhte.vn/data/attachment-files/2025/06/8756053_Hinh_Dang_Fanpage_49.png
+570,mocha,Mocha,Mocha,drink,75,3.0,10.0,2.5,300,1.0,True,https://midwestniceblog.com/wp-content/uploads/2023/06/homemade-mocha-latte.jpg
+571,caramel_macchiato,Caramel macchiato,Caramel macchiato,drink,68,2.5,10.0,2.0,300,1.0,True,https://i5.walmartimages.com/seo/Starbucks-Iced-Espresso-Caramel-Macchiato-Premium-Iced-Coffee-Drink-40-oz-Bottle_44febc8e-1b52-4ba7-9f46-0eb25157662c.156855118302508389dfe11c3b0ad313.jpeg
+572,sua_dua_uong,Sữa dừa,Coconut milk drink,drink,44,0.4,5.0,2.5,250,1.0,True,https://file.hstatic.net/1000220639/file/ca_phe_sua_dua_dalgona_e7d786bf91ba45b4bfda30dce4939c4f.jpg
+573,sua_hanh_nhan,Sữa hạnh nhân,"Almond milk, unsweetened",drink,15,0.6,0.6,1.1,250,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/sua_hat_hanh_nhan_4f17fd7f8b.png
+574,sua_yen_mach,Sữa yến mạch,Oat milk,drink,48,1.0,7.5,1.5,250,1.0,True,https://static-images.vnncdn.net/files/publish/2023/6/15/true-milk-1-778.jpg
+575,sua_bap,Sữa bắp,Sweet corn milk,drink,53,1.2,9.0,1.4,250,1.0,True,https://photos.icheckcdn.net/TItICpd__XSJawhB_CE-w0EzgW_pAZcX6IStMo4otuU.jpg
+576,sinh_to_sapoche,Sinh tố sapôchê,Sapodilla smoothie,drink,103,1.5,22.0,1.0,300,1.0,True,https://cdn.tgdd.vn/2021/12/CookRecipe/Avatar/sinh-to-sapoche-cong-thuc-duoc-chia-se-tu-nguoi-dung-thumbnail.jpg
+577,sinh_to_mit,Sinh tố mít,Jackfruit smoothie,drink,93,1.0,21.0,0.5,300,1.0,True,https://bepmina.vn/wp-content/uploads/2021/08/cach-lam-sinh-to-mit-sua-chua.jpeg
+578,sinh_to_sau_rieng,Sinh tố sầu riêng,Durian smoothie,drink,127,1.5,20.0,4.5,300,1.0,True,https://bazaarvietnam.vn/wp-content/uploads/2022/07/harper-bazaar-cach-lam-sinh-to-sau-rieng-ngon-6.jpeg
+579,sinh_to_mang_cau_xiem,Sinh tố mãng cầu,Soursop smoothie,drink,80,0.8,18.0,0.5,300,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/cach_lam_sinh_to_mang_cau_ta_thumb_87b608a86c.JPG
+580,sinh_to_viet_quat,Sinh tố việt quất,Blueberry smoothie,drink,89,1.0,19.0,1.0,300,1.0,True,https://cdn.cuabac.com/uploads/2024/10/cach-lam-sinh-to-viet-quat-28.jpg
+581,nuoc_ep_oi,Nước ép ổi,Guava juice,drink,44,0.4,10.0,0.3,250,1.0,True,https://images2.thanhnien.vn/528068263637045248/2025/9/30/1-1759226590489433855869.jpg
+582,nuoc_ep_can_tay,Nước ép cần tây,Celery juice,drink,12,0.6,2.2,0.1,250,1.0,True,https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2021/11/25/nuoc-ep-can-tay-2-1637856251428193749771.jpg
+583,nuoc_ep_ca_chua,Nước ép cà chua,Tomato juice,drink,20,0.8,3.8,0.2,250,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_12_638379769427953944_cach-lam-nuoc-ep-ca-chua.jpg
+584,nuoc_ep_nho,Nước ép nho,Grape juice,drink,62,0.4,15.0,0.1,250,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/nuoc_ep_nho_c33474cf82.jpg
+585,nuoc_ep_luu,Nước ép lựu,Pomegranate juice,drink,55,0.2,13.0,0.3,250,1.0,True,https://www.lorca.vn/wp-content/uploads/2023/10/8-7-scaled.jpg
+586,nuoc_ep_xoai,Nước ép xoài,Mango juice,drink,60,0.5,14.0,0.3,250,1.0,True,https://truejuice.vn/articles/wp-content/uploads/2021/04/nuoc-ep-xoai-duy-tri-huyet-ap.jpg
+587,nuoc_ep_buoi,Nước ép bưởi,Grapefruit juice,drink,39,0.5,9.0,0.1,250,1.0,True,https://images2.thanhnien.vn/528068263637045248/2025/12/20/nuoc-ep-buoi-cung-cap-calo-va-duong-tu-nhien-do-do-nguoi-gap-van-de-kiem-soat-duong-huyet-nhu-dai-thao-duong-nen-chu-y-khau-phan-anh-ai-1766220297335433912202.png
+588,nuoc_ep_dua_leo,Nước ép dưa leo,Cucumber juice,drink,16,0.5,3.4,0.1,250,1.0,True,https://vinut.vn/wp-content/uploads/2023/04/nuoc-ep-dua-leo-tac-dung-va-cach-ket-hop-6440cf836e555.jpg
+589,nuoc_chanh_day,Nước chanh dây,Passion fruit juice,drink,55,0.5,13.0,0.1,250,1.0,True,https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/nuoc_ep_chanh_day_01_5915cbf1fc.jpg
+590,soda_chanh,Soda chanh,Lime soda,drink,40,0.0,10.0,0.0,250,1.0,True,https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/187699/Originals/soda-chanh-4.jpg
+591,soda_viet_quat,Soda việt quất,Blueberry soda,drink,45,0.0,11.0,0.0,300,1.0,True,https://cdn.tgdd.vn/2021/09/CookRecipe/Avatar/soda-viet-quat-tuoi-thumbnail.jpg
+592,soda_kem,Soda kem,Cream soda float,drink,84,0.5,15.0,2.5,300,1.0,True,https://www.exoticsnackguys.com/cdn/shop/files/aafa786a971a87791e635dd33bdec08777638e0a4262419d8d9bcea87e6f7fdd_1080x.webp?v=1734479771
+593,cola_zero,Cola không đường,Zero sugar cola,drink,0,0.0,0.0,0.0,330,1.0,True,https://hcm04.vstorage.vngcloud.vn/ssv-product-image/18935049502323.jpg?1758819644694
+594,bia_khong_con,Bia không cồn,Non-alcoholic beer,drink,37,0.3,4.0,0.1,330,1.0,True,https://digitalcontent.api.tesco.com/v2/media/ghs/73a0c66c-91bc-46c0-b8ad-ac4593b91f8b/39ce3322-4992-414f-bad9-e00ae6f87c16_265341308.jpeg
+595,ruou_gao,Rượu gạo,Rice wine,drink,130,0.3,5.0,0.0,50,1.0,True,https://ruouthanhvan.com/wp-content/uploads/2023/12/Ruou-gao-Thanh-Van-4-sao-29-vol-20L.jpg
+596,cocktail,Cocktail,Cocktail,drink,150,0.1,12.0,0.0,150,1.0,True,https://punchdrink.com/wp-content/uploads/2021/06/Article-Modern-Classic-Gin-Basil-Smash-Cocktail-Recipe.jpg?resize=1920
+597,cola,Cola,Cola,drink,42,0.0,10.5,0.0,390,1.04,True,https://hotelmart.vn/uploads/share-images/2022/05/13/2026_i627ddb23e7815.png
+598,pepsi,Pepsi,Pepsi,drink,43,0.0,11.0,0.0,405,1.04,True,https://digitalcontent.api.tesco.com/v2/media/ghs/c570b749-8117-4f17-a8e9-f0a2deb13625/snapshotimagehandler_1638843783.jpeg
+599,fanta,Fanta,Fanta orange soda,drink,45,0.0,11.0,0.0,390,1.04,True,https://asmart.com.vn/wp-content/uploads/2021/09/NN-cam-Fanta-lon-330ml.jpg
